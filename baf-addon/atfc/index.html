@@ -75,7 +75,7 @@
                   <a class="nav-link scrollto" href="#wordpress_plugins">WordPress Plugins</a>
                   <a class="nav-link scrollto" href="#html5_templates">HTML5 Templates</a>
                 </nav>
-                <small><i>Doc Last Update:</i> 30/06/2025</small>
+                <small><i>Doc Last Update:</i> 23/12/2026</small>
               </nav>
               <!-- doc-menu-->
             </div>
@@ -90,8 +90,8 @@
                 <h2 class="section-title">Ajaxified FAQ Search - Advanced FAQ Addon</h2>
                 <div class="section-block">
                   <ul>
-                    <li><strong>Plugin Version:</strong> 2.1.2</li>
-                    <li><strong>Plugin Last Update:</strong> 30/06/2025</li>
+                    <li><strong>Plugin Version:</strong> 2.1.4</li>
+                    <li><strong>Plugin Last Update:</strong> 23/12/2026</li>
                     <li><strong>Plugin Create Date:</strong> 04/05/2015</li>
                     <li><strong>Web Site: </strong><a href="https://bluewindlab.net/">https://bluewindlab.net</a></li>
                     <li><strong>Email Us:</strong> <a href="mailto:hkhan.cse@gmail.com">hkhan.cse@gmail.com</a></li>
@@ -255,6 +255,11 @@
                 <h2 class="section-title">Addon Shortcodes</h2>
 
                 <div class="section-block">
+                  <p>The addon loads its frontend scripts and styles only when they are needed: on pages where the
+                    <code>[afs_search]</code> shortcode is used, or site-wide while the sticky search button is enabled.
+                    Its settings script loads only on the Ajaxified Search settings screen.
+                  </p>
+
                   <h3 class="block-title" id="display_search_box">Display Search Box:</h3>
                   <p>You can also display search box any where of you're site using shortcode.</p>
 
@@ -275,7 +280,12 @@
                 <div class="section-block">
                   <p>- Addon has extensive option panel that allows you to configure search window according to you're
                     need. You can set Sticky Button Display status, Sticky Container Background, Search Window
-                    Background, Pop up Window In Animation, Pop up Window Out Animation, FAQ Pagination settings .</p>
+                    Background, Pop up Window In Animation, Pop up Window Out Animation, FAQ Pagination settings, and
+                    the accordion theme used for search results.</p>
+
+                  <p>The accordion theme defaults to <strong>Default</strong> when no selection is saved. Choose a
+                    built-in theme or Custom Theme. Custom Theme colors are managed in the BWL Advanced FAQ Manager
+                    settings panel; use the link below the theme selector to open it.</p>
 
                   <div class="doc-img-box">
                     <a href="img/options/option_panel.png" class="venobox">
@@ -430,6 +440,28 @@
                 <div class="section-block">
                   <div class="row">
                     <div class="col-md-12 col-12">
+
+                      <div>
+                        <b>2026, December 23 - v 2.1.4</b>
+                        <ul class="square-list">
+                          <li><b>Updated:</b> Frontend scripts and styles now load when the sticky search button is
+                            enabled or the current page contains the search shortcode.</li>
+                          <li><b>Updated:</b> Admin scripts now load only on the Ajaxified Search settings screen.</li>
+                          <li><b>Fixed:</b> Search AJAX requests issue to display results correctly.</li>
+                          <li><b>Fixed:</b> FAQ Manager inline theme script output error.</li>
+                          <li><b>Added:</b> Accordion theme selection option in the plugin settings.</li>
+                          <li><b>Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2025, July 30 - v 2.1.3</b>
+                        <ul class="square-list">
+                          <li><b>Updated:</b> Plugin code.</li>
+                          <li><b>Updated:</b> Plugin language/translation file.</li>
+                          <li><b>Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
 
                       <div>
                         <b>2025, June 30 - v 2.1.2</b>
