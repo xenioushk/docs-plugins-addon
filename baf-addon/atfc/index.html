@@ -66,6 +66,8 @@
                 <a class="nav-link scrollto" href="#translate_addon">Translate Addon</a>
                 <a class="nav-link scrollto" href="#trouble_shoot">Troubleshooting</a>
 
+                <a class="nav-link scrollto" href="#developer_testing">Developer Testing</a>
+
                 <a class="nav-link scrollto" href="#upgrade_notes">Upgrade Notes</a>
                 <a class="nav-link scrollto" href="#change_log">Change Log</a>
                 <a class="nav-link scrollto" href="#source_credit">Source & Credit</a>
@@ -433,6 +435,44 @@
                 <!-- doc-section-->
               </section>
 
+              <!-- Developer Testing Section -->
+              <section id="developer_testing" class="doc-section">
+                <h2 class="section-title">Developer Testing</h2>
+                <div class="section-block">
+                  <p>The plugin includes PHP quality checks, PHP unit tests, WordPress integration tests, and
+                    JavaScript unit tests. Install Composer and npm development dependencies from the plugin directory:
+                  </p>
+                  <pre><code>composer install
+npm ci</code></pre>
+
+                  <h3 class="block-title">PHP checks</h3>
+                  <pre><code>composer test:unit
+composer lint:php
+composer analyse</code></pre>
+                  <p>PHPCS warnings remain visible. PHPCS errors and PHPStan findings fail the quality check.</p>
+
+                  <h3 class="block-title">JavaScript unit tests</h3>
+                  <pre><code>npm run test:unit:ci</code></pre>
+
+                  <h3 class="block-title">WordPress integration tests</h3>
+                  <p>Integration tests use a dedicated MySQL database in Docker and an isolated WordPress core
+                    checkout. Copy <code>.env.testing.example</code> to <code>.env.testing</code>, set
+                    <code>AFS_WP_CORE_DIR</code> to the absolute path of the WordPress core checkout, and start the
+                    test database:
+                  </p>
+                  <pre><code>docker compose --env-file .env.testing -f compose.integration.yaml up -d --wait wordpress-test-db
+composer test:integration
+docker compose --env-file .env.testing -f compose.integration.yaml down --volumes --remove-orphans</code></pre>
+                  <p>The integration setup only accepts its dedicated <code>afs_wordpress_tests</code> database.
+                    Keep <code>.env.testing</code> local; it is ignored by Git.</p>
+
+                  <h3 class="block-title">GitLab CI</h3>
+                  <p>GitLab runs PHP quality, PHP unit, WordPress integration, and JavaScript unit jobs in the test
+                    stage before build and deployment. These jobs are blocking, so a failed test prevents deployment.
+                    CI integration tests use WordPress 7.0 and an isolated database for each pipeline.</p>
+                </div>
+              </section>
+
               <!-- Change Log Section  -->
               <section id="change_log" class="doc-section">
                 <h2 class="section-title">Change Log</h2>
@@ -450,6 +490,12 @@
                           <li><b>Fixed:</b> Search AJAX requests issue to display results correctly.</li>
                           <li><b>Fixed:</b> FAQ Manager inline theme script output error.</li>
                           <li><b>Added:</b> Accordion theme selection option in the plugin settings.</li>
+                          <li><b>Security:</b> Validated saved option values and theme colors before use in inline styles
+                            and AJAX markup.</li>
+                          <li><b>Security:</b> Rendered suggestion titles as text, rejected unsafe suggestion link
+                            protocols, and validated search request values.</li>
+                          <li><b>Security:</b> Added nonce verification to the privileged installation counter
+                            request and removed dynamic shortcode construction.</li>
                           <li><b>Updated:</b> Plugin documentation.</li>
                         </ul>
                       </div>

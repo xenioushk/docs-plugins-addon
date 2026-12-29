@@ -63,6 +63,7 @@
 
                 <a class="nav-link scrollto" href="#translate_addon">Translate Addon</a>
                 <a class="nav-link scrollto" href="#trouble_shoot">Troubleshooting</a>
+                <a class="nav-link scrollto" href="#developer_testing">Developer Testing</a>
 
                 <a class="nav-link scrollto" href="#upgrade_notes">Upgrade Notes</a>
                 <a class="nav-link scrollto" href="#change_log">Change Log</a>
@@ -74,7 +75,7 @@
                   <a class="nav-link scrollto" href="#html5_templates">HTML5 Templates</a>
                 </nav>
 
-                <small><i>Doc Last Update:</i> 23/12/2026</small>
+                <small><i>Doc Last Update:</i> 24/12/2026</small>
               </nav>
               <!-- doc-menu-->
 
@@ -576,6 +577,42 @@
 
               </section>
 
+              <!-- Developer Testing Section -->
+
+              <section id="developer_testing" class="doc-section">
+                <h2 class="section-title">Developer Testing</h2>
+                <div class="section-block">
+                  <p>The addon includes PHP quality checks, PHP unit tests, WordPress integration tests, and
+                    JavaScript unit tests. Install development dependencies in the plugin directory:</p>
+                  <pre><code>composer install
+npm ci</code></pre>
+
+                  <h3 class="block-title">PHP checks</h3>
+                  <pre><code>composer test:unit
+composer lint:php
+composer analyse</code></pre>
+                  <p>PHPCS warnings remain visible. PHPCS errors and PHPStan findings fail the quality job.</p>
+
+                  <h3 class="block-title">JavaScript unit tests</h3>
+                  <pre><code>npm run test:unit:ci</code></pre>
+
+                  <h3 class="block-title">WordPress integration tests</h3>
+                  <p>Integration tests use a dedicated MySQL database in Docker and a WordPress core checkout. Copy
+                    <code>.env.testing.example</code> to <code>.env.testing</code>, set <code>FTFWC_WP_CORE_DIR</code>
+                    to the absolute path of the core checkout, and run:</p>
+                  <pre><code>docker compose --env-file .env.testing -f compose.integration.yaml up -d --wait wordpress-test-db
+composer test:integration
+docker compose --env-file .env.testing -f compose.integration.yaml down --volumes --remove-orphans</code></pre>
+                  <p>The configuration only accepts the dedicated <code>ftfwc_wordpress_tests</code> database. Keep
+                    <code>.env.testing</code> local; Git ignores it.</p>
+
+                  <h3 class="block-title">GitLab CI</h3>
+                  <p>PHP quality, PHP unit, WordPress integration, and JavaScript unit jobs run in the test stage before
+                    build and deployment. The jobs are blocking, so failed tests prevent deployment. CI uses WordPress
+                    7.0 and an isolated database per pipeline.</p>
+                </div>
+              </section>
+
               <!-- Change Log Block  -->
 
               <section id="change_log" class="doc-section">
@@ -597,6 +634,12 @@
                           <li><b>Improved:</b> FAQ meta box confirms removal and warns about unsaved FAQ changes.</li>
                           <li><b>Added:</b> Accordion theme selection for the WooCommerce FAQ tab, including custom FAQ
                             Manager theme colors.</li>
+                          <li><b>Added:</b> Blocking CI coverage for PHP quality, PHP unit, WordPress integration, and
+                            JavaScript unit tests.</li>
+                          <li><b>Security:</b> Added nonce verification to the privileged installation counter AJAX
+                            request.</li>
+                          <li><b>Security:</b> Sanitized FAQ IDs and shortcode options before invoking the nested FAQ
+                            shortcode, preventing attribute injection.</li>
                           <li><b>Updated:</b> Plugin documentation.</li>
                         </ul>
                       </div>
