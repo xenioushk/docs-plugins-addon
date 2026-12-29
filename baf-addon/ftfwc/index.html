@@ -1,135 +1,147 @@
 <!DOCTYPE html>
 
 <html lang="en">
+
 <head>
-<title>FAQ Tab For WooCommerce - Advanced FAQ Addon Documentation</title>
-<!-- Meta -->
-<meta charset="utf-8"/>
-<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
-<meta content="FAQ Tab For WooCommerce - Advanced FAQ Addon Documentation" name="description"/>
-<meta content="Mahbub Alam Khan" name="author"/>
-<link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css"/>
-<link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/all.min.css" rel="stylesheet"/>
-<link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/styles.css" rel="stylesheet"/>
-<style>
-/* Documentation changelog toggle */
-#change_log .changelog-old,
-#changelog .changelog-old { display: none !important; }
-#change_log.change-log-expanded .changelog-old,
-#changelog.change-log-expanded .changelog-old { display: block !important; }
-#change_log .changelog-toggle,
-#changelog .changelog-toggle {
-  display: inline-block;
-  margin-top: 12px;
-  padding: 8px 14px;
-  border: 1px solid #6c757d;
-  border-radius: 4px;
-  background: #fff;
-  color: #333;
-  cursor: pointer;
-}
-</style>
+  <title>FAQ Tab For WooCommerce - Advanced FAQ Addon Documentation</title>
+  <!-- Meta -->
+  <meta charset="utf-8" />
+  <meta content="IE=edge" http-equiv="X-UA-Compatible" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <meta content="FAQ Tab For WooCommerce - Advanced FAQ Addon Documentation" name="description" />
+  <meta content="Mahbub Alam Khan" name="author" />
+  <link
+    href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800"
+    rel="stylesheet" type="text/css" />
+  <link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/all.min.css" rel="stylesheet" />
+  <link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/styles.css" rel="stylesheet" />
+  <style>
+    /* Documentation changelog toggle */
+    #change_log .changelog-old,
+    #changelog .changelog-old {
+      display: none !important;
+    }
+
+    #change_log.change-log-expanded .changelog-old,
+    #changelog.change-log-expanded .changelog-old {
+      display: block !important;
+    }
+
+    #change_log .changelog-toggle,
+    #changelog .changelog-toggle {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 8px 14px;
+      border: 1px solid #6c757d;
+      border-radius: 4px;
+      background: #fff;
+      color: #333;
+      cursor: pointer;
+    }
+  </style>
 </head>
+
 <body class="body-green">
-<div class="page-wrapper">
-<!-- ******Header****** -->
-<header class="header" id="header">
-<div class="container">
-<div class="branding">
-<h1 class="logo text-center">
-<a href="index.html">
-<span class="text-bold">
-                FAQ Tab For WooCommerce<br/>
+  <div class="page-wrapper">
+    <!-- ******Header****** -->
+    <header class="header" id="header">
+      <div class="container">
+        <div class="branding">
+          <h1 class="logo text-center">
+            <a href="index.html">
+              <span class="text-bold">
+                FAQ Tab For WooCommerce<br />
                 BWL Advanced FAQ Addon Documentation
               </span>
-</a>
-</h1>
-</div>
-<!-- branding-->
-</div>
-</header>
-<div class="doc-wrapper">
-<div class="container">
-<div class="doc-body row">
-<div class="doc-sidebar col-md-3 col-12 order-0 d-none d-md-flex">
-<div class="doc-nav" id="doc-nav">
-<nav class="nav doc-menu flex-column sticky" id="doc-menu">
-<a class="nav-link scrollto sub-menu-sign" href="#addon-overview-section">Addon Overview &amp;
+            </a>
+          </h1>
+        </div>
+        <!-- branding-->
+      </div>
+    </header>
+    <div class="doc-wrapper">
+      <div class="container">
+        <div class="doc-body row">
+          <div class="doc-sidebar col-md-3 col-12 order-0 d-none d-md-flex">
+            <div class="doc-nav" id="doc-nav">
+              <nav class="nav doc-menu flex-column sticky" id="doc-menu">
+                <a class="nav-link scrollto sub-menu-sign" href="#addon-overview-section">Addon Overview &amp;
                   Installation</a>
-<nav class="doc-sub-menu nav flex-column">
-<a class="nav-link scrollto" href="#requirements">Requirements</a>
-<a class="nav-link scrollto" href="#installation_steps">Installation Steps</a>
-</nav>
-<a class="nav-link scrollto" href="#how_to_operate">Operate Addon</a>
-<a class="nav-link scrollto" href="#addon_option_panel">Addon Option Panel</a>
-<a class="nav-link scrollto" href="#translate_addon">Translate Addon</a>
-<a class="nav-link scrollto" href="#trouble_shoot">Troubleshooting</a>
-<a class="nav-link scrollto" href="#developer_testing">Developer Testing</a>
-<a class="nav-link scrollto" href="#upgrade_notes">Upgrade Notes</a>
-<a class="nav-link scrollto" href="#change_log">Change Log</a>
-<a class="nav-link scrollto" href="#source_credit">Source &amp; Credit</a>
-<a class="nav-link" href="https://bluewindlab.net/all-products/" target="_blank">Our Products ↗️</a>
-<small><i>Doc Last Update:</i> 12/29/202612/29/2026</small>
-</nav>
-<!-- doc-menu-->
-</div>
-</div>
-<!-- doc-sidebar-->
-<div class="doc-content col-md-9 col-12 order-1">
-<div class="content-inner">
-<section class="doc-section" id="addon-overview-section">
-<h2 class="section-title">FAQ Tab For WooCommerce - Advanced FAQ Addon</h2>
-<div class="section-block">
-<ul>
-<li><strong>Plugin Version:</strong> 2.1.4</li>
-<li><strong>Plugin Last Update:</strong> 23/12/2026</li>
-<li><strong>Plugin Create Date:</strong>
+                <nav class="doc-sub-menu nav flex-column">
+                  <a class="nav-link scrollto" href="#requirements">Requirements</a>
+                  <a class="nav-link scrollto" href="#installation_steps">Installation Steps</a>
+                </nav>
+                <a class="nav-link scrollto" href="#how_to_operate">Operate Addon</a>
+                <a class="nav-link scrollto" href="#addon_option_panel">Addon Option Panel</a>
+                <a class="nav-link scrollto" href="#translate_addon">Translate Addon</a>
+                <a class="nav-link scrollto" href="#trouble_shoot">Troubleshooting</a>
+                <a class="nav-link scrollto" href="#developer_testing">Developer Testing</a>
+                <a class="nav-link scrollto" href="#upgrade_notes">Upgrade Notes</a>
+                <a class="nav-link scrollto" href="#change_log">Change Log</a>
+                <a class="nav-link scrollto" href="#source_credit">Source &amp; Credit</a>
+                <a class="nav-link" href="https://bluewindlab.net/all-products/" target="_blank">Our Products ↗️</a>
+                <small><i>Doc Last Update:</i> 12/29/202612/29/2026</small>
+              </nav>
+              <!-- doc-menu-->
+            </div>
+          </div>
+          <!-- doc-sidebar-->
+          <div class="doc-content col-md-9 col-12 order-1">
+            <div class="content-inner">
+              <section class="doc-section" id="addon-overview-section">
+                <h2 class="section-title">FAQ Tab For WooCommerce - Advanced FAQ Addon</h2>
+                <div class="section-block">
+                  <ul>
+                    <li><strong>Plugin Version:</strong> 2.1.4</li>
+                    <li><strong>Plugin Last Update:</strong> 23/12/2026</li>
+                    <li><strong>Plugin Create Date:</strong>
                       04/05/2015</li>
-<li><strong>Web Site:
+                    <li><strong>Web Site:
                       </strong>
-<a href="https://bluewindlab.net/">https://bluewindlab.net</a>
-</li>
-<li><strong>Email Us:</strong>
-<a href="mailto:hkhan.cse@gmail.com">hkhan.cse@gmail.com</a>
-</li>
-<li><strong>Developed By:</strong> Mahbub Alam Khan
+                      <a href="https://bluewindlab.net/">https://bluewindlab.net</a>
                     </li>
-<li>
-<strong>Skype:
+                    <li><strong>Email Us:</strong>
+                      <a href="mailto:hkhan.cse@gmail.com">hkhan.cse@gmail.com</a>
+                    </li>
+                    <li><strong>Developed By:</strong> Mahbub Alam Khan
+                    </li>
+                    <li>
+                      <strong>Skype:
                       </strong>
                       bluewindlab
                     </li>
-</ul>
-<p>
+                  </ul>
+                  <p>
                     If you like this plugin, please spare a minute to rate it.
-                    <br/>
-<a href="https://codecanyon.net/item/faq-tab-for-woocommerce-advanced-faq-addon/12033214" target="_blank">https://codecanyon.net/item/faq-tab-for-woocommerce-advanced-faq-addon/12033214</a>
-<br/>
+                    <br />
+                    <a href="https://codecanyon.net/item/faq-tab-for-woocommerce-advanced-faq-addon/12033214"
+                      target="_blank">https://codecanyon.net/item/faq-tab-for-woocommerce-advanced-faq-addon/12033214</a>
+                    <br />
                     If you want any support, Please feel free to contact me via my profile page
-                    <a href="https://codecanyon.net/user/xenioushk" target="_blank">https://codecanyon.net/user/xenioushk</a>.
+                    <a href="https://codecanyon.net/user/xenioushk"
+                      target="_blank">https://codecanyon.net/user/xenioushk</a>.
                   </p>
-<h3 class="block-title">Addon Overview</h3>
-<p>
-<strong>FAQ Tab For WooCommerce</strong>
+                  <h3 class="block-title">Addon Overview</h3>
+                  <p>
+                    <strong>FAQ Tab For WooCommerce</strong>
                     allows you to convert you're FAQ posts in to WooCommerce product FAQ item with in a minute.
                     You can add unlimited number of FAQ post as product FAQ items and using drag drop feature sort them
                     according to you're choice.
                   </p>
-<p>
+                  <p>
                     Addon comes with Unique Searchable Accordion jQuery Plugin. So that you're user can easily find
                     their required contents from long FAQ lists.
                     Also pagination feature gives the flexibility to present large no of FAQ items very easily.
                   </p>
-<p>
+                  <p>
                     In admin panel, Addon automatically integrate two custom columns(No of FAQs and FAQ Tab Display
                     Status) with each WooCommerce product. This options gives you a quick
                     overview about product FAQ status. you can easily show/hide FAQ tab using
                     <strong>Quick and Bulk Edit option</strong>. You can also doing this while add/edit product
                     information.
                   </p>
-<p>
+                  <p>
                     Addon also brings
                     <strong>extensive option panel</strong>
                     that allows you to configure FAQ tabs according to you're need. You can set FAQ tab order, set TAB
@@ -137,33 +149,33 @@
                     Checkout plugin outlook in WordPress site-
 
                   </p>
-<div class="doc-img-box">
-<a class="venobox" href="img/addon_output/demo.png">
-<img alt="doc_img" class="img-fluid" src="img/addon_output/demo.png"/>
-</a>
-</div>
-</div>
-</section>
-<!--  Installation Section -->
-<section class="doc-section" id="installation-section">
-<div class="section-block" id="requirements">
-<h3 class="block-title">Installation Requirements</h3>
-<p>
+                  <div class="doc-img-box">
+                    <a class="venobox" href="img/addon_output/demo.png">
+                      <img alt="doc_img" class="img-fluid" src="img/addon_output/demo.png" />
+                    </a>
+                  </div>
+                </div>
+              </section>
+              <!--  Installation Section -->
+              <section class="doc-section" id="installation-section">
+                <div class="section-block" id="requirements">
+                  <h3 class="block-title">Installation Requirements</h3>
+                  <p>
                     You need at least WordPress version 4.8+ installed for this plugin to work properly. It is strongly
                     recommended that you always use the latest stable version of WordPress to ensure
                     all known bugs and security issues are fixed. Other requirements:
                   </p>
-<ul>
-<li>PHP version 5.3 or greater.</li>
-<li>MySQL version 5.0.15 or greater.</li>
-</ul>
-<div class="callout-block callout-info">
-<div class="icon-holder">
-<i class="fas fa-info-circle text-light"></i>
-</div>
-<div class="content">
-<h4 class="callout-title text-light">Note:</h4>
-<p>
+                  <ul>
+                    <li>PHP version 5.3 or greater.</li>
+                    <li>MySQL version 5.0.15 or greater.</li>
+                  </ul>
+                  <div class="callout-block callout-info">
+                    <div class="icon-holder">
+                      <i class="fas fa-info-circle text-light"></i>
+                    </div>
+                    <div class="content">
+                      <h4 class="callout-title text-light">Note:</h4>
+                      <p>
                         You need to install
                         <a href="https://1.envato.market/baf-wp" target="_blank">
                           BWL Advanced FAQ Manager Plugin</a>
@@ -171,52 +183,52 @@
                         <b>1.6.5</b>
                         required.
                       </p>
-</div>
-</div>
-</div>
-<div class="section-block" id="installation_steps">
-<div class="row">
-<div class="col-md-12 col-12">
-<h3 class="block-title">Installation Steps</h3>
-<p>To install a plugin, you must first upload the plugin files and then activate the theme. The
+                    </div>
+                  </div>
+                </div>
+                <div class="section-block" id="installation_steps">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <h3 class="block-title">Installation Steps</h3>
+                      <p>To install a plugin, you must first upload the plugin files and then activate the theme. The
                         plugin files can be uploaded in two ways:</p>
-<ul>
-<li>
-<strong>FTP Upload:</strong>
+                      <ul>
+                        <li>
+                          <strong>FTP Upload:</strong>
                           Using your FTP client, upload the non-zipped plugin folder into the /wp-content/plugins/
                           folder on your server.
                         </li>
-<li>
-<strong>WordPress Upload:</strong>
+                        <li>
+                          <strong>WordPress Upload:</strong>
                           Navigate to Plugins &gt;&gt; Add New &gt;&gt; Upload Plugin.
                           Go to browse, and select the zipped theme folder. Hit "Install Now" and the theme will be
                           uploaded and installed.
                         </li>
-</ul>
-<p>
-<strong>Step 01:</strong>
+                      </ul>
+                      <p>
+                        <strong>Step 01:</strong>
                         Go to WP admin dashboard and click on
                         <em>Plugins &gt;&gt; Add New</em>.
                       </p>
-<div class="doc-img-box">
-<a class="venobox" href="img/installation/1.jpg">
-<img alt="doc_img" class="img-fluid" src="img/installation/1.jpg"/>
-</a>
-</div>
-<p>
-<strong>Step 02:</strong>
+                      <div class="doc-img-box">
+                        <a class="venobox" href="img/installation/1.jpg">
+                          <img alt="doc_img" class="img-fluid" src="img/installation/1.jpg" />
+                        </a>
+                      </div>
+                      <p>
+                        <strong>Step 02:</strong>
                         Click on
                         <em>
                           Upload Plugin</em>
                         and upload the "faq-tab-for-woocommerce.zip" file.
                       </p>
-<div class="doc-img-box">
-<a class="venobox" href="img/installation/2.jpg">
-<img alt="doc_img" class="img-fluid" src="img/installation/2.jpg"/>
-</a>
-</div>
-<p>
-<strong>Step 03:</strong>
+                      <div class="doc-img-box">
+                        <a class="venobox" href="img/installation/2.jpg">
+                          <img alt="doc_img" class="img-fluid" src="img/installation/2.jpg" />
+                        </a>
+                      </div>
+                      <p>
+                        <strong>Step 03:</strong>
                         Once plugin successfully uploaded in your server you will get an message to activate it. Click
                         on
                         <b>Activate Plugin</b>
@@ -224,33 +236,33 @@
                         After activating plugin, you will redirect in plugins section of wp-admin panel and display new
                         installed plugins information in there.
                       </p>
-<div class="doc-img-box">
-<a class="venobox" href="img/installation/3.jpg">
-<img alt="doc_img" class="img-fluid" src="img/installation/3.jpg"/>
-</a>
-</div>
-<p>
-<strong>Step 04:</strong>
+                      <div class="doc-img-box">
+                        <a class="venobox" href="img/installation/3.jpg">
+                          <img alt="doc_img" class="img-fluid" src="img/installation/3.jpg" />
+                        </a>
+                      </div>
+                      <p>
+                        <strong>Step 04:</strong>
                         Now you are ready to use FAQ Tab For WooCommerce Addon! In left sidebar menu you will see a new
                         section like following image.
                       </p>
-<div class="doc-img-box">
-<a class="venobox" href="img/installation/4.jpg">
-<img alt="doc_img" class="img-fluid" src="img/installation/4.jpg"/>
-</a>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section class="doc-section" id="how_to_operate">
-<h3 class="section-title">Operate The Addon</h3>
-<p>
+                      <div class="doc-img-box">
+                        <a class="venobox" href="img/installation/4.jpg">
+                          <img alt="doc_img" class="img-fluid" src="img/installation/4.jpg" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <section class="doc-section" id="how_to_operate">
+                <h3 class="section-title">Operate The Addon</h3>
+                <p>
                   The addon frontend scripts and styles load on product pages with assigned FAQs when the FAQ tab is
                   visible. Admin scripts and styles load on product edit and product list screens, and on the addon
                   settings screen.
                 </p>
-<p>
+                <p>
                   - Once installation has been completed successfully, go to
                   <strong>Products</strong>
                   page from admin menu.
@@ -259,31 +271,31 @@
                   <strong>FAQ Tab Display Status</strong>)
                   with each WooCommerce product row.
                 </p>
-<div class="doc-img-box">
-<a class="venobox" href="img/operate_addon//01_custom_column.png">
-<img alt="doc_img" class="img-fluid" src="img/operate_addon//01_custom_column.png"/>
-</a>
-</div>
-<p>
+                <div class="doc-img-box">
+                  <a class="venobox" href="img/operate_addon//01_custom_column.png">
+                    <img alt="doc_img" class="img-fluid" src="img/operate_addon//01_custom_column.png" />
+                  </a>
+                </div>
+                <p>
                   - Now, click on any product 'Edit' link and you will see
                   <strong>FAQ Item Settings</strong>
                   section
                   just below the product description editor box. Click
                   <strong>Add New</strong>
                   button will allow you to add new FAQ
-                  item. You can also show/hide FAQ tab from this section. Check following image-<br/>
-</p>
-<div class="doc-img-box">
-<a class="venobox" href="img/operate_addon//02_add_unlimited_faq.png">
-<img alt="doc_img" class="img-fluid" src="img/operate_addon//02_add_unlimited_faq.png"/>
-</a>
-</div>
-<p>
+                  item. You can also show/hide FAQ tab from this section. Check following image-<br />
+                </p>
+                <div class="doc-img-box">
+                  <a class="venobox" href="img/operate_addon//02_add_unlimited_faq.png">
+                    <img alt="doc_img" class="img-fluid" src="img/operate_addon//02_add_unlimited_faq.png" />
+                  </a>
+                </div>
+                <p>
                   The FAQ selector supports searching. A FAQ can only be assigned once per product. The X control asks
                   for confirmation before removing an item, and changing, adding, removing, or reordering FAQ items
                   warns you before leaving without saving.
                 </p>
-<p>
+                <p>
                   - Once you added all the items successfully, click
                   <strong>Update</strong>
                   button to save all the change and
@@ -291,12 +303,12 @@
                   results of filtered
                   items.
                 </p>
-<div class="doc-img-box">
-<a class="venobox" href="img/operate_addon//03_live_search.png">
-<img alt="doc_img" class="img-fluid" src="img/operate_addon//03_live_search.png"/>
-</a>
-</div>
-<p>
+                <div class="doc-img-box">
+                  <a class="venobox" href="img/operate_addon//03_live_search.png">
+                    <img alt="doc_img" class="img-fluid" src="img/operate_addon//03_live_search.png" />
+                  </a>
+                </div>
+                <p>
                   - Using
                   <strong>Quick Edit</strong>
                   &amp;
@@ -304,55 +316,55 @@
                   feature you can easily change the status
                   of FAQ tab display settings.
                 </p>
-<div class="doc-img-box">
-<a class="venobox" href="img/operate_addon//04_quick_bulk_edit.png">
-<img alt="doc_img" class="img-fluid" src="img/operate_addon//04_quick_bulk_edit.png"/>
-</a>
-</div>
-</section>
-<section class="doc-section" id="addon_option_panel">
-<h3 class="section-title">Addon Option Panel</h3>
-<p>
+                <div class="doc-img-box">
+                  <a class="venobox" href="img/operate_addon//04_quick_bulk_edit.png">
+                    <img alt="doc_img" class="img-fluid" src="img/operate_addon//04_quick_bulk_edit.png" />
+                  </a>
+                </div>
+              </section>
+              <section class="doc-section" id="addon_option_panel">
+                <h3 class="section-title">Addon Option Panel</h3>
+                <p>
                   Configure the FAQ tab title and position, display options, pagination, and accordion theme from the
                   addon settings.
                   The accordion theme can be set to Default, Light, Red, Blue, Green, Pink, Orange, or Custom Theme.
                   Default is used when no valid theme is selected. Custom Theme uses the colors configured in the FAQ
                   Manager settings.
                 </p>
-<div class="doc-img-box">
-<a class="venobox" href="img/options/option_panel.png">
-<img alt="doc_img" class="img-fluid" src="img/options/option_panel.png"/>
-</a>
-</div>
-</section>
-<section class="doc-section" id="translate_addon">
-<h2 class="section-title">Translate FAQ Plugin</h2>
-<p>
-<strong>FAQ Tab For WooCommerce</strong>
+                <div class="doc-img-box">
+                  <a class="venobox" href="img/options/option_panel.png">
+                    <img alt="doc_img" class="img-fluid" src="img/options/option_panel.png" />
+                  </a>
+                </div>
+              </section>
+              <section class="doc-section" id="translate_addon">
+                <h2 class="section-title">Translate FAQ Plugin</h2>
+                <p>
+                  <strong>FAQ Tab For WooCommerce</strong>
                   WordPress Plugin offers amazing translation feature. Besides the English, you can easily translate the
                   plugin text into other languages.
                   Check following steps to translate "FAQ Tab For WooCommerce" WordPress plugin.
                 </p>
-<div class="section-block">
-<h3 class="block-title">Addon Translation Steps</h3>
-<div class="row">
-<div class="col-md-12 col-12">
-<p>
-<strong class="steps">Step 01:
+                <div class="section-block">
+                  <h3 class="block-title">Addon Translation Steps</h3>
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <p>
+                        <strong class="steps">Step 01:
                         </strong>
                         To translate the plugin texts, please download and install Poedit software in your computer.
                         Here goes the download link-
                         <a href="https://poedit.net/download" target="_blank">https://poedit.net/download</a>
-</p>
-<p>
-<strong class="steps">Step 02:
+                      </p>
+                      <p>
+                        <strong class="steps">Step 02:
                         </strong>
                         Next, navigate to
                         <strong>/wp-content/plugins/bwl-advanced-faq-manager/lang/</strong>. You will get a file named
                         <strong>en_EN.po</strong>.
                       </p>
-<p>
-<strong class="steps">Step 03:
+                      <p>
+                        <strong class="steps">Step 03:
                         </strong>
                         Our Plugin text-domain is 'baf-faqtfw'. Now, we want to translate our theme text in to
                         <strong>Dutch</strong>
@@ -361,9 +373,9 @@
                         <strong>en_EN.po</strong>
                         file and rename it as
                         <strong>baf-faqtfw-de_DE.po</strong>
-</p>
-<p>
-<strong class="steps">Step 04:
+                      </p>
+                      <p>
+                        <strong class="steps">Step 04:
                         </strong>
                         Now, open that newly created 'baf-faqtfw-de_DE.po' file using
                         <strong>Poedit</strong>
@@ -373,370 +385,384 @@
                         <strong>Translation</strong>
                         box.
                       </p>
-<p>
-<strong class="steps">Step 05:
+                      <p>
+                        <strong class="steps">Step 05:
                         </strong>
                         Finally, save the file and you will get 'baf-faqtfw-de_DE.mo' file inside
                         <strong>languages</strong>
                         folder.
                       </p>
-<div class="callout-block callout-info">
-<div class="icon-holder">
-<i class="fas fa-info-circle text-light"></i>
-</div>
-<div class="content">
-<h4 class="callout-title text-light">Note:</h4>
-<p class="text-light">
+                      <div class="callout-block callout-info">
+                        <div class="icon-holder">
+                          <i class="fas fa-info-circle text-light"></i>
+                        </div>
+                        <div class="content">
+                          <h4 class="callout-title text-light">Note:</h4>
+                          <p class="text-light">
                             Not sure about country and language code? Get your
-                            <a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Country-Codes.html#Country-Codes" target="_blank">Country Code
+                            <a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Country-Codes.html#Country-Codes"
+                              target="_blank">Country Code
                             </a>
                             and
-                            <a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Usual-Language-Codes.html#Usual-Language-Codes" target="_blank">Language code</a>.
+                            <a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Usual-Language-Codes.html#Usual-Language-Codes"
+                              target="_blank">Language code</a>.
                           </p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Troubleshooting Section  -->
-<section class="doc-section" id="trouble_shoot">
-<h2 class="section-title">Troubleshooting</h2>
-<!--  FAQ/Troubleshoot Block  -->
-<div class="section-block">
-<!--  Start FAQ Section -->
-<div class="accordion" id="faq_accordion">
-<!--  FAQ#1 -->
-<div class="card">
-<div class="card-header" id="headingOne">
-<a class="btn-link collapsed" data-target="#faq_1" data-toggle="collapse" href="#">
-<i class="fas fa-question-circle"></i>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <!-- Troubleshooting Section  -->
+              <section class="doc-section" id="trouble_shoot">
+                <h2 class="section-title">Troubleshooting</h2>
+                <!--  FAQ/Troubleshoot Block  -->
+                <div class="section-block">
+                  <!--  Start FAQ Section -->
+                  <div class="accordion" id="faq_accordion">
+                    <!--  FAQ#1 -->
+                    <div class="card">
+                      <div class="card-header" id="headingOne">
+                        <a class="btn-link collapsed" data-target="#faq_1" data-toggle="collapse" href="#">
+                          <i class="fas fa-question-circle"></i>
                           I got message - 'You need to download &amp; install BWL Advanced FAQ Manager Plugin to use
                           Ajaxified FAQ Search - Advanced FAQ Addon. Minimum version 1.5.7 required ! '. What should I
                           do?
                         </a>
-</div>
-<div aria-labelledby="headingOne" class="collapse" data-parent="#faq_accordion" id="faq_1">
-<div class="card-body">
-<p>
+                      </div>
+                      <div aria-labelledby="headingOne" class="collapse" data-parent="#faq_accordion" id="faq_1">
+                        <div class="card-body">
+                          <p>
                             You need to install
                             <a href="https://1.envato.market/baf-wp" target="_blank">
                               BWL Advanced FAQ Manager Plugin</a>
                             to use "Ajaxified FAQ Search - Advanced FAQ Addon".
                           </p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Upgrade Notes Block  -->
-<section class="doc-section" id="upgrade_notes">
-<h2 class="section-title">Upgrade Notes</h2>
-<div class="section-block">
-<div class="row">
-<div class="col-md-12 col-12">
-<div class="callout-block callout-info">
-<div class="icon-holder">
-<i class="fas fa-info-circle text-light"></i>
-</div>
-<div class="content">
-<h4 class="callout-title text-light">Important Note:</h4>
-<p>If you modified any files of plugin, please take a backup before update all files and
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <!-- Upgrade Notes Block  -->
+              <section class="doc-section" id="upgrade_notes">
+                <h2 class="section-title">Upgrade Notes</h2>
+                <div class="section-block">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <div class="callout-block callout-info">
+                        <div class="icon-holder">
+                          <i class="fas fa-info-circle text-light"></i>
+                        </div>
+                        <div class="content">
+                          <h4 class="callout-title text-light">Important Note:</h4>
+                          <p>If you modified any files of plugin, please take a backup before update all files and
                             folder. We highly recommend to take backup of language files.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="row">
-<div class="col-md-12 col-12">
-<p>
-<b>Upgrading from 2.1.0 to 2.1.1</b>
-</p>
-<ul>
-<li>Replace all files and directories in your
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <p>
+                        <b>Upgrading from 2.1.0 to 2.1.1</b>
+                      </p>
+                      <ul>
+                        <li>Replace all files and directories in your
                           <strong>plugins/faq-tab-for-woocommerce</strong>
                           folder.
                         </li>
-</ul>
-</div>
-</div>
-</div>
-</section>
-<!-- Developer Testing Section -->
-<section class="doc-section" id="developer_testing">
-<h2 class="section-title">Developer Testing</h2>
-<div class="section-block">
-<p>The addon includes PHP quality checks, PHP unit tests, WordPress integration tests, and
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <!-- Developer Testing Section -->
+              <section class="doc-section" id="developer_testing">
+                <h2 class="section-title">Developer Testing</h2>
+                <div class="section-block">
+                  <p>The addon includes PHP quality checks, PHP unit tests, WordPress integration tests, and
                     JavaScript unit tests. Install development dependencies in the plugin directory:</p>
-<pre><code>composer install
+                  <pre><code>composer install
 npm ci</code></pre>
-<h3 class="block-title">PHP checks</h3>
-<pre><code>composer test:unit
+                  <h3 class="block-title">PHP checks</h3>
+                  <pre><code>composer test:unit
 composer lint:php
 composer analyse</code></pre>
-<p>PHPCS warnings remain visible. PHPCS errors and PHPStan findings fail the quality job.</p>
-<h3 class="block-title">JavaScript unit tests</h3>
-<pre><code>npm run test:unit:ci</code></pre>
-<h3 class="block-title">WordPress integration tests</h3>
-<p>Integration tests use a dedicated MySQL database in Docker and a WordPress core checkout. Copy
+                  <p>PHPCS warnings remain visible. PHPCS errors and PHPStan findings fail the quality job.</p>
+                  <h3 class="block-title">JavaScript unit tests</h3>
+                  <pre><code>npm run test:unit:ci</code></pre>
+                  <h3 class="block-title">WordPress integration tests</h3>
+                  <p>Integration tests use a dedicated MySQL database in Docker and a WordPress core checkout. Copy
                     <code>.env.testing.example</code> to <code>.env.testing</code>, set <code>FTFWC_WP_CORE_DIR</code>
-                    to the absolute path of the core checkout, and run:</p>
-<pre><code>docker compose --env-file .env.testing -f compose.integration.yaml up -d --wait wordpress-test-db
+                    to the absolute path of the core checkout, and run:
+                  </p>
+                  <pre><code>docker compose --env-file .env.testing -f compose.integration.yaml up -d --wait wordpress-test-db
 composer test:integration
 docker compose --env-file .env.testing -f compose.integration.yaml down --volumes --remove-orphans</code></pre>
-<p>The configuration only accepts the dedicated <code>ftfwc_wordpress_tests</code> database. Keep
-                    <code>.env.testing</code> local; Git ignores it.</p>
-<h3 class="block-title">GitLab CI</h3>
-<p>PHP quality, PHP unit, WordPress integration, and JavaScript unit jobs run in the test stage before
+                  <p>The configuration only accepts the dedicated <code>ftfwc_wordpress_tests</code> database. Keep
+                    <code>.env.testing</code> local; Git ignores it.
+                  </p>
+                  <h3 class="block-title">GitLab CI</h3>
+                  <p>PHP quality, PHP unit, WordPress integration, and JavaScript unit jobs run in the test stage before
                     build and deployment. The jobs are blocking, so failed tests prevent deployment. CI uses WordPress
                     7.0 and an isolated database per pipeline.</p>
-</div>
-</section>
-<!-- Change Log Block  -->
-<section class="doc-section" id="change_log">
-<h2 class="section-title">Change Log</h2>
-<div class="section-block">
-<div class="row">
-<div class="col-md-12 col-12">
-<div class="changelog-release changelog-recent">
-<b>2026, December 23 - v 2.1.4</b>
-<ul class="square-list">
-<li><b>🔥 Improved:</b> Frontend assets load only on product pages with a visible FAQ tab.</li>
-<li><b>🔥 Improved:</b> Admin assets load only on product screens.</li>
-<li><b>🔥 Improved:</b> FAQ assignments searchable selectors and prevent duplicate FAQ .</li>
-<li><b>🔥 Improved:</b> FAQ meta box confirms removal and warns about unsaved FAQ changes.</li>
-<li><b>🚀 Added:</b> Accordion theme selection for the WooCommerce FAQ tab, including custom FAQ Manager theme colors.</li>
-<li><b>🚀 Added:</b> Blocking CI coverage for PHP quality, PHP unit, WordPress integration, and JavaScript unit tests.</li>
-<li><b>🚀 Added:</b> Security: Added nonce verification to the privileged installation counter AJAX request.</li>
-<li><b>🔥 Updated:</b> Security: Sanitized FAQ IDs and shortcode options before invoking the nested FAQ shortcode, preventing attribute injection.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-recent">
-<b>2025, June 30 - v 2.1.1</b>
-<ul class="square-list">
-<li><b>🔥 Updated:</b> Plugin for latest WooCommerce</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-recent">
-<b>2025, May 13 - v 2.0.1</b>
-<ul class="square-list">
-<li><b>🔥 Updated:</b> Plugin for latest WooCommerce</li>
-<li><b>🔥 Updated:</b> Plugin for WooCommerce 9.8.2</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-old">
-<b>2025, April 24 - v 2.0.0</b>
-<ul class="square-list">
-<li><b>🔥 Updated:</b> Plugin for WordPress 6.8</li>
-<li><b>🔥 Updated:</b> Plugin filters, shortcodes, CMB, options panel, auto updater.</li>
-<li><b>🔥 Updated:</b> Plugin for WooCommerce 9.8.2</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-old">
-<b>2025, March 20 - v 1.1.9</b>
-<ul class="square-list">
-<li><b>🔥 Updated:</b> Plugin for WordPress 6.7.2</li>
-<li><b>🔥 Updated:</b> Plugin for WooCommerce 9.7.1</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-old">
-<b>2024, December 09 - v 1.1.8</b>
-<ul class="square-list">
-<li><b>🔥 Updated:</b> Plugin for WordPress 6.7.1</li>
-<li><b>🔥 Updated:</b> Plugin for WooCommerce 9.4.3</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-old">
-<b>2024, July 17 - v 1.1.7</b>
-<ul class="square-list">
-<li><b>🔥 Updated:</b> Plugin code.</li>
-<li><b>🔥 Updated:</b> Plugin for WordPress 6.5.5</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-old">
-<b>2024, June 14 - v 1.1.6</b>
-<ul class="square-list">
-<li><b>✅ Fixed:</b> Plugin update notice warning message.</li>
-<li><b>🔥 Updated:</b> Plugin for WordPress 6.5.4</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-old">
-<b>2023, September 11 - v 1.1.5</b>
-<ul class="square-list">
-<li><b>🔥 Updated:</b> Plugin code issues.</li>
-<li><b>🔥 Updated:</b> Plugin for WordPress 6.3.1</li>
-<li><b>🔥 Updated:</b> Plugin for WooCommerce 8.0.3</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-old">
-<b>2023, August 10 - v 1.1.4</b>
-<ul class="square-list">
-<li><b>🔥 Updated:</b> Plugin admin panel product column issues.</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<p>
-<b>2023, August, 03 - v 1.1.3 </b>
-<br/><b>- Fixed:</b> Plugin code issues.
+                </div>
+              </section>
+              <!-- Change Log Block  -->
+              <section class="doc-section" id="change_log">
+                <h2 class="section-title">Change Log</h2>
+                <div class="section-block">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <div class="changelog-release changelog-recent">
+                        <b>2026, December 23 - v 2.1.4</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Improved:</b> Frontend assets load only on product pages with a visible FAQ tab.
+                          </li>
+                          <li><b>🔥 Improved:</b> Admin assets load only on product screens.</li>
+                          <li><b>🔥 Improved:</b> FAQ assignments searchable selectors and prevent duplicate FAQ .</li>
+                          <li><b>🔥 Improved:</b> FAQ meta box confirms removal and warns about unsaved FAQ changes.
+                          </li>
+                          <li><b>🚀 Added:</b> Accordion theme selection for the WooCommerce FAQ tab, including custom
+                            FAQ Manager theme colors.</li>
+                          <li><b>🚀 Added:</b> Blocking CI coverage for PHP quality, PHP unit, WordPress integration,
+                            and JavaScript unit tests.</li>
+                          <li><b>🚀 Added:</b> Security: Added nonce verification to the privileged installation counter
+                            AJAX request.</li>
+                          <li><b>🔥 Updated:</b> Security: Sanitized FAQ IDs and shortcode options before invoking the
+                            nested FAQ shortcode, preventing attribute injection.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2025, June 30 - v 2.1.1</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin for latest WooCommerce</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2025, May 13 - v 2.0.1</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin for latest WooCommerce</li>
+                          <li><b>🔥 Updated:</b> Plugin for WooCommerce 9.8.2</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-old">
+                        <b>2025, April 24 - v 2.0.0</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.8</li>
+                          <li><b>🔥 Updated:</b> Plugin filters, shortcodes, CMB, options panel, auto updater.</li>
+                          <li><b>🔥 Updated:</b> Plugin for WooCommerce 9.8.2</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-old">
+                        <b>2025, March 20 - v 1.1.9</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.7.2</li>
+                          <li><b>🔥 Updated:</b> Plugin for WooCommerce 9.7.1</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-old">
+                        <b>2024, December 09 - v 1.1.8</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.7.1</li>
+                          <li><b>🔥 Updated:</b> Plugin for WooCommerce 9.4.3</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-old">
+                        <b>2024, July 17 - v 1.1.7</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin code.</li>
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.5.5</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-old">
+                        <b>2024, June 14 - v 1.1.6</b>
+                        <ul class="square-list">
+                          <li><b>✅ Fixed:</b> Plugin update notice warning message.</li>
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.5.4</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-old">
+                        <b>2023, September 11 - v 1.1.5</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin code issues.</li>
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.3.1</li>
+                          <li><b>🔥 Updated:</b> Plugin for WooCommerce 8.0.3</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-old">
+                        <b>2023, August 10 - v 1.1.4</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin admin panel product column issues.</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <p>
+                        <b>2023, August, 03 - v 1.1.3 </b>
+                        <br /><b>- Fixed:</b> Plugin code issues.
                       </p>
-<p>
-<b>2023, July, 30 - v 1.1.2 </b>
-<br/><b>- Fixed:</b> Plugin code issues.
+                      <p>
+                        <b>2023, July, 30 - v 1.1.2 </b>
+                        <br /><b>- Fixed:</b> Plugin code issues.
                       </p>
-<p>
-<b>2023, July, 27 - v 1.1.1 </b>
-<br/><b>- Fixed:</b> Plugin code issues.
+                      <p>
+                        <b>2023, July, 27 - v 1.1.1 </b>
+                        <br /><b>- Fixed:</b> Plugin code issues.
                       </p>
-<p>
-<b>2019, January, 18 - v 1.0.5
+                      <p>
+                        <b>2019, January, 18 - v 1.0.5
                         </b>
-<br/><b>- Improved:</b>
+                        <br /><b>- Improved:</b>
                         Compatibility checked for WooCommerce latest version.
-                        <br/><b>- Improved:</b>
+                        <br /><b>- Improved:</b>
                         Plugin performance.
-                        <br/><b>- Updated:</b>
+                        <br /><b>- Updated:</b>
                         Plugin language/translation file.
-                        <br/><b>- Updated:</b>
+                        <br /><b>- Updated:</b>
                         Plugin documentation.
                       </p>
-<p>
-<b>2018, August, 25 - v 1.0.4
+                      <p>
+                        <b>2018, August, 25 - v 1.0.4
                         </b>
-<br/><b>- Improved:</b>
+                        <br /><b>- Improved:</b>
                         Compatibility checked for WooCommerce(3.4.x) latest version.
-                        <br/><b>- Improved:</b>
+                        <br /><b>- Improved:</b>
                         Plugin performance.
-                        <br/><b>- Updated:</b>
+                        <br /><b>- Updated:</b>
                         Plugin language/translation file.
-                        <br/><b>- Updated:</b>
+                        <br /><b>- Updated:</b>
                         Plugin documentation.
                       </p>
-<p>
-<b>2018, March, 24 - v 1.0.3
+                      <p>
+                        <b>2018, March, 24 - v 1.0.3
                         </b>
-<br/><b>- Improved:</b>
+                        <br /><b>- Improved:</b>
                         Compatibility checked for WooCommerce(3.3.4) latest version.
-                        <br/><b>- Improved:</b>
+                        <br /><b>- Improved:</b>
                         Plugin performance.
-                        <br/><b>- Updated:</b>
+                        <br /><b>- Updated:</b>
                         Plugin language/translation file.
-                        <br/><b>- Updated:</b>
+                        <br /><b>- Updated:</b>
                         Plugin documentation.
                       </p>
-<p>
-<b>2018, March, 06 - v 1.0.2
+                      <p>
+                        <b>2018, March, 06 - v 1.0.2
                         </b>
-<br/><b>- Improved:</b>
+                        <br /><b>- Improved:</b>
                         Compatibility checked for WooCommerce(3.3.3) latest version.
-                        <br/><b>- Improved:</b>
+                        <br /><b>- Improved:</b>
                         Plugin performance.
-                        <br/><b>- Updated:</b>
+                        <br /><b>- Updated:</b>
                         Plugin language/translation file.
-                        <br/><b>- Updated:</b>
+                        <br /><b>- Updated:</b>
                         Plugin documentation.
                       </p>
-<p>
-<b>2017, July, 31 - v 1.0.1
+                      <p>
+                        <b>2017, July, 31 - v 1.0.1
                         </b>
-<br/><b>- Fixed:</b>
+                        <br /><b>- Fixed:</b>
                         WooCommerce 3.x.x notice issue.
-                        <br/><b>- Improved:</b>
+                        <br /><b>- Improved:</b>
                         Addon Option Panel.
-                        <br/><b>- Fixed:</b>
+                        <br /><b>- Fixed:</b>
                         Language issue.
-                        <br/><b>- Improved:</b>
+                        <br /><b>- Improved:</b>
                         Load JS and CSS file where actually required.
-                        <br/><b>- Improved:</b>
+                        <br /><b>- Improved:</b>
                         Plugin performance.
-                        <br/><b>- Updated:</b>
+                        <br /><b>- Updated:</b>
                         Plugin language/translation file.
-                        <br/><b>- Updated:</b>
+                        <br /><b>- Updated:</b>
                         Plugin documentation.
                       </p>
-<p>
-<b>2015, August, 16 - v 1.0.0
+                      <p>
+                        <b>2015, August, 16 - v 1.0.0
                         </b>
-<br/><i>- Initial release</i>
-</p>
-</div>
-</div>
-</div>
-<button aria-expanded="false" class="changelog-toggle" type="button">Show More</button></section>
-<!-- Source & Credit Block  -->
-<section class="doc-section" id="source_credit">
-<h2 class="section-title">Sources and Credits</h2>
-<div class="section-block">
-<div class="row">
-<div class="col-md-12 col-12">
-<ol>
-<li>
-<a href="https://www.jquery.com/">jQuery Plugin</a><br/>
-</li>
-<li>
-<a href="fontawesome.io/">Font Awesome</a><br/>
-</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<footer class="footer text-center" id="footer">
-<div class="container">
-<div class="row">
-<div class="col-6 text-left">
-<span>Copyright © 2026 -
-            <a class="text-info" href="https://bluewindlab.net/?utm_source=docs-plugins-addon&utm_medium=referral&utm_campaign=ftfwc-documentation&utm_content=footer" target="_blank">BlueWindLab</a>. All Rights
+                        <br /><i>- Initial release</i>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <button aria-expanded="false" class="changelog-toggle" type="button">Show More</button>
+              </section>
+              <!-- Source & Credit Block  -->
+              <section class="doc-section" id="source_credit">
+                <h2 class="section-title">Sources and Credits</h2>
+                <div class="section-block">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <ol>
+                        <li>
+                          <a href="https://www.jquery.com/">jQuery Plugin</a><br />
+                        </li>
+                        <li>
+                          <a href="fontawesome.io/">Font Awesome</a><br />
+                        </li>
+                      </ol>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer class="footer text-center" id="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-6 text-left">
+          <span>Copyright © 2026 -
+            <a class="text-info"
+              href="https://bluewindlab.net/?utm_source=docs-plugins-addon&utm_medium=referral&utm_campaign=ftfwc-documentation&utm_content=footer"
+              target="_blank">BlueWindLab</a>. All Rights
             Reserved.</span>
-</div>
-<div class="col-6 text-right">
-<!--/* This template is released under the Creative Commons Attribution 3.0 License. Please keep the attribution link below when using for your own project. Thank you for your support. :) If you'd like to use the template without the attribution, you can buy the commercial license via our website: themes.3rdwavemedia.com */-->
-<span>Designed by
+        </div>
+        <div class="col-6 text-right">
+          <!--/* This template is released under the Creative Commons Attribution 3.0 License. Please keep the attribution link below when using for your own project. Thank you for your support. :) If you'd like to use the template without the attribution, you can buy the commercial license via our website: themes.3rdwavemedia.com */-->
+          <span>Designed by
             <a class="text-info" href="https://themes.3rdwavemedia.com/" target="_blank">Xiaoying Riley</a>.</span>
-</div>
-</div>
-</div>
-</footer>
-<a id="backTop">Back To Top</a>
-<!-- Main Javascript -->
-<script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/all.min.js" type="text/javascript"></script>
-<script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/main.js" type="text/javascript"></script>
-<script>
-// Documentation changelog toggle
-(function () {
-  var section = document.getElementById('change_log') || document.getElementById('changelog');
-  var button = section && section.querySelector('.changelog-toggle');
-  if (!section || !button) return;
-  button.addEventListener('click', function () {
-    var expanded = section.classList.toggle('change-log-expanded');
-    button.setAttribute('aria-expanded', expanded ? 'true' : 'false');
-    button.textContent = expanded ? 'Show Less' : 'Show More';
-  });
-}());
-</script>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <a id="backTop">Back To Top</a>
+  <!-- Main Javascript -->
+  <script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/all.min.js" type="text/javascript"></script>
+  <script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/main.js" type="text/javascript"></script>
+  <script>
+    // Documentation changelog toggle
+    (function () {
+      var section = document.getElementById('change_log') || document.getElementById('changelog');
+      var button = section && section.querySelector('.changelog-toggle');
+      if (!section || !button) return;
+      button.addEventListener('click', function () {
+        var expanded = section.classList.toggle('change-log-expanded');
+        button.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+        button.textContent = expanded ? 'Show Less' : 'Show More';
+      });
+    }());
+  </script>
 </body>
+
 </html>

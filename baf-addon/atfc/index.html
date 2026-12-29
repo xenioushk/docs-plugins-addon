@@ -1,607 +1,637 @@
 <!DOCTYPE html>
 
 <html lang="en">
+
 <head>
-<title>Ajaxified FAQ Search - Advanced FAQ Addon Documentation</title>
-<!-- Meta -->
-<meta charset="utf-8"/>
-<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
-<meta content="Ajaxified FAQ Search - Advanced FAQ Addon Documentation" name="description"/>
-<meta content="Mahbub Alam Khan" name="author"/>
-<link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css"/>
-<link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/all.min.css" rel="stylesheet"/>
-<link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/styles.css" rel="stylesheet"/>
-<style>
-/* Documentation changelog toggle */
-#change_log .changelog-old,
-#changelog .changelog-old { display: none !important; }
-#change_log.change-log-expanded .changelog-old,
-#changelog.change-log-expanded .changelog-old { display: block !important; }
-#change_log .changelog-toggle,
-#changelog .changelog-toggle {
-  display: inline-block;
-  margin-top: 12px;
-  padding: 8px 14px;
-  border: 1px solid #6c757d;
-  border-radius: 4px;
-  background: #fff;
-  color: #333;
-  cursor: pointer;
-}
-</style>
+  <title>Ajaxified FAQ Search - Advanced FAQ Addon Documentation</title>
+  <!-- Meta -->
+  <meta charset="utf-8" />
+  <meta content="IE=edge" http-equiv="X-UA-Compatible" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <meta content="Ajaxified FAQ Search - Advanced FAQ Addon Documentation" name="description" />
+  <meta content="Mahbub Alam Khan" name="author" />
+  <link
+    href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800"
+    rel="stylesheet" type="text/css" />
+  <link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/all.min.css" rel="stylesheet" />
+  <link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/styles.css" rel="stylesheet" />
+  <style>
+    /* Documentation changelog toggle */
+    #change_log .changelog-old,
+    #changelog .changelog-old {
+      display: none !important;
+    }
+
+    #change_log.change-log-expanded .changelog-old,
+    #changelog.change-log-expanded .changelog-old {
+      display: block !important;
+    }
+
+    #change_log .changelog-toggle,
+    #changelog .changelog-toggle {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 8px 14px;
+      border: 1px solid #6c757d;
+      border-radius: 4px;
+      background: #fff;
+      color: #333;
+      cursor: pointer;
+    }
+  </style>
 </head>
+
 <body class="body-green">
-<div class="page-wrapper">
-<!-- ******Header****** -->
-<header class="header" id="header">
-<div class="container">
-<div class="branding">
-<h1 class="logo text-center">
-<a href="index.html">
-<span class="text-bold">
-                Ajaxified FAQ Search<br/>
+  <div class="page-wrapper">
+    <!-- ******Header****** -->
+    <header class="header" id="header">
+      <div class="container">
+        <div class="branding">
+          <h1 class="logo text-center">
+            <a href="index.html">
+              <span class="text-bold">
+                Ajaxified FAQ Search<br />
                 BWL Advanced FAQ Addon Documentation
               </span>
-</a>
-</h1>
-</div>
-<!-- branding-->
-</div>
-</header>
-<div class="doc-wrapper">
-<div class="container">
-<div class="doc-body row">
-<div class="doc-sidebar col-md-3 col-12 order-0 d-none d-md-flex">
-<div class="doc-nav" id="doc-nav">
-<nav class="nav doc-menu flex-column sticky" id="doc-menu">
-<a class="nav-link scrollto sub-menu-sign" href="#addon-overview-section">Addon Overview &amp;
+            </a>
+          </h1>
+        </div>
+        <!-- branding-->
+      </div>
+    </header>
+    <div class="doc-wrapper">
+      <div class="container">
+        <div class="doc-body row">
+          <div class="doc-sidebar col-md-3 col-12 order-0 d-none d-md-flex">
+            <div class="doc-nav" id="doc-nav">
+              <nav class="nav doc-menu flex-column sticky" id="doc-menu">
+                <a class="nav-link scrollto sub-menu-sign" href="#addon-overview-section">Addon Overview &amp;
                   Installation</a>
-<nav class="doc-sub-menu nav flex-column">
-<a class="nav-link scrollto" href="#requirements">Requirements</a>
-<a class="nav-link scrollto" href="#installation_steps">Installation Steps</a>
-</nav>
-<a class="nav-link scrollto" href="#how_to_operate">Operate Addon</a>
-<a class="nav-link scrollto sub-menu-sign" href="#plugin_shortcodes">Addon Shortcodes</a>
-<nav class="doc-sub-menu nav flex-column">
-<a class="nav-link scrollto" href="#display_search_box">Display Search Box</a>
-<a class="nav-link scrollto" href="#custom_search_placeholder">Custom Search Placeholder</a>
-</nav>
-<a class="nav-link scrollto" href="#addon_option_panel">Addon Option Panel</a>
-<a class="nav-link scrollto" href="#video_tutorials">Video Tutorials</a>
-<a class="nav-link scrollto" href="#translate_addon">Translate Addon</a>
-<a class="nav-link scrollto" href="#trouble_shoot">Troubleshooting</a>
-<a class="nav-link scrollto" href="#developer_testing">Developer Testing</a>
-<a class="nav-link scrollto" href="#upgrade_notes">Upgrade Notes</a>
-<a class="nav-link scrollto" href="#change_log">Change Log</a>
-<a class="nav-link scrollto" href="#source_credit">Source &amp; Credit</a>
-<a class="nav-link" href="https://bluewindlab.net/all-products/" target="_blank">Our Products ↗️</a>
-<small><i>Doc Last Update:</i> 12/29/202612/29/2026</small>
-</nav>
-<!-- doc-menu-->
-</div>
-</div>
-<!-- doc-sidebar-->
-<div class="doc-content col-md-9 col-12 order-1">
-<div class="content-inner">
-<!--  Overview Section -->
-<section class="doc-section" id="addon-overview-section">
-<h2 class="section-title">Ajaxified FAQ Search - Advanced FAQ Addon</h2>
-<div class="section-block">
-<ul>
-<li><strong>Plugin Version:</strong> 2.1.4</li>
-<li><strong>Plugin Last Update:</strong> 23/12/2026</li>
-<li><strong>Plugin Create Date:</strong> 04/05/2015</li>
-<li><strong>Web Site: </strong><a href="https://bluewindlab.net/">https://bluewindlab.net</a></li>
-<li><strong>Email Us:</strong> <a href="mailto:hkhan.cse@gmail.com">hkhan.cse@gmail.com</a></li>
-<li><strong>Developed By:</strong> Md Mahbub Alam Khan</li>
-<li><strong>Skype: </strong> bluewindlab</li>
-</ul>
-<p>
-                    If you like this plugin, please spare a minute to rate it. <br/>
-<a href="https://codecanyon.net/item/ajaxified-faq-search-advanced-faq-addon/12033214" target="_blank">https://codecanyon.net/item/ajaxified-faq-search-advanced-faq-addon/12033214</a>
-<br/>
+                <nav class="doc-sub-menu nav flex-column">
+                  <a class="nav-link scrollto" href="#requirements">Requirements</a>
+                  <a class="nav-link scrollto" href="#installation_steps">Installation Steps</a>
+                </nav>
+                <a class="nav-link scrollto" href="#how_to_operate">Operate Addon</a>
+                <a class="nav-link scrollto sub-menu-sign" href="#plugin_shortcodes">Addon Shortcodes</a>
+                <nav class="doc-sub-menu nav flex-column">
+                  <a class="nav-link scrollto" href="#display_search_box">Display Search Box</a>
+                  <a class="nav-link scrollto" href="#custom_search_placeholder">Custom Search Placeholder</a>
+                </nav>
+                <a class="nav-link scrollto" href="#addon_option_panel">Addon Option Panel</a>
+                <a class="nav-link scrollto" href="#video_tutorials">Video Tutorials</a>
+                <a class="nav-link scrollto" href="#translate_addon">Translate Addon</a>
+                <a class="nav-link scrollto" href="#trouble_shoot">Troubleshooting</a>
+                <a class="nav-link scrollto" href="#developer_testing">Developer Testing</a>
+                <a class="nav-link scrollto" href="#upgrade_notes">Upgrade Notes</a>
+                <a class="nav-link scrollto" href="#change_log">Change Log</a>
+                <a class="nav-link scrollto" href="#source_credit">Source &amp; Credit</a>
+                <a class="nav-link" href="https://bluewindlab.net/all-products/" target="_blank">Our Products ↗️</a>
+                <small><i>Doc Last Update:</i> 12/29/202612/29/2026</small>
+              </nav>
+              <!-- doc-menu-->
+            </div>
+          </div>
+          <!-- doc-sidebar-->
+          <div class="doc-content col-md-9 col-12 order-1">
+            <div class="content-inner">
+              <!--  Overview Section -->
+              <section class="doc-section" id="addon-overview-section">
+                <h2 class="section-title">Ajaxified FAQ Search - Advanced FAQ Addon</h2>
+                <div class="section-block">
+                  <ul>
+                    <li><strong>Plugin Version:</strong> 2.1.4</li>
+                    <li><strong>Plugin Last Update:</strong> 23/12/2026</li>
+                    <li><strong>Plugin Create Date:</strong> 04/05/2015</li>
+                    <li><strong>Web Site: </strong><a href="https://bluewindlab.net/">https://bluewindlab.net</a></li>
+                    <li><strong>Email Us:</strong> <a href="mailto:hkhan.cse@gmail.com">hkhan.cse@gmail.com</a></li>
+                    <li><strong>Developed By:</strong> Md Mahbub Alam Khan</li>
+                    <li><strong>Skype: </strong> bluewindlab</li>
+                  </ul>
+                  <p>
+                    If you like this plugin, please spare a minute to rate it. <br />
+                    <a href="https://codecanyon.net/item/ajaxified-faq-search-advanced-faq-addon/12033214"
+                      target="_blank">https://codecanyon.net/item/ajaxified-faq-search-advanced-faq-addon/12033214</a>
+                    <br />
                     If you want any support, Please feel free to contact me via my profile page
-                    <a href="https://codecanyon.net/user/xenioushk" target="_blank">https://codecanyon.net/user/xenioushk</a>.
+                    <a href="https://codecanyon.net/user/xenioushk"
+                      target="_blank">https://codecanyon.net/user/xenioushk</a>.
                   </p>
-<h3 class="block-title">Addon Overview</h3>
-<p><strong>Ajaxified FAQ Search</strong> is a powerful addon for BWL Advanced FAQ Manager that allows
-                    you're user to find <strong>Frequently Ask Questions</strong> quickly &amp; easily from you're website.
+                  <h3 class="block-title">Addon Overview</h3>
+                  <p><strong>Ajaxified FAQ Search</strong> is a powerful addon for BWL Advanced FAQ Manager that allows
+                    you're user to find <strong>Frequently Ask Questions</strong> quickly &amp; easily from you're
+                    website.
                   </p>
-<p>This addon comes with 25+ animated modal window with sticky button for the best user
+                  <p>This addon comes with 25+ animated modal window with sticky button for the best user
                     experience(UX). Plugin comes with almost zero configruation and zero coding requirement feature.</p>
-<p>Addon also brings <strong>extensive option panel</strong> that allows you to configure search
+                  <p>Addon also brings <strong>extensive option panel</strong> that allows you to configure search
                     window settings according to you're need. You can set window color , Turn ON/OFF search sticky
                     button, Change sticky button colors, set Pagination, set animation and many more.</p>
-<div class="doc-img-box">
-<a class="venobox" href="img/addon_output/demo.png">
-<img alt="doc_img" class="img-fluid" src="img/addon_output/demo.png"/>
-</a>
-</div>
-</div>
-</section>
-<!--  Installation Section -->
-<section class="doc-section" id="installation-section">
-<div class="section-block" id="requirements">
-<h3 class="block-title">Installation Requirements</h3>
-<p>You need at least WordPress version 4.8+ installed for this plugin to work properly. It is strongly
+                  <div class="doc-img-box">
+                    <a class="venobox" href="img/addon_output/demo.png">
+                      <img alt="doc_img" class="img-fluid" src="img/addon_output/demo.png" />
+                    </a>
+                  </div>
+                </div>
+              </section>
+              <!--  Installation Section -->
+              <section class="doc-section" id="installation-section">
+                <div class="section-block" id="requirements">
+                  <h3 class="block-title">Installation Requirements</h3>
+                  <p>You need at least WordPress version 4.8+ installed for this plugin to work properly. It is strongly
                     recommended that you always use the latest stable version of WordPress to ensure all known bugs and
                     security issues are fixed. Other requirements:</p>
-<ul>
-<li>PHP version 5.3 or greater.</li>
-<li>MySQL version 5.0.15 or greater.</li>
-</ul>
-<div class="callout-block callout-info">
-<div class="icon-holder">
-<i class="fas fa-info-circle text-light"></i>
-</div>
-<div class="content">
-<h4 class="callout-title text-light">Note:</h4>
-<p>You need to install <a href="https://1.envato.market/baf-wp" target="_blank"> BWL Advanced FAQ
+                  <ul>
+                    <li>PHP version 5.3 or greater.</li>
+                    <li>MySQL version 5.0.15 or greater.</li>
+                  </ul>
+                  <div class="callout-block callout-info">
+                    <div class="icon-holder">
+                      <i class="fas fa-info-circle text-light"></i>
+                    </div>
+                    <div class="content">
+                      <h4 class="callout-title text-light">Note:</h4>
+                      <p>You need to install <a href="https://1.envato.market/baf-wp" target="_blank"> BWL Advanced FAQ
                           Manager Plugin</a> to use "Ajaxified FAQ Search - Advanced FAQ Addon". Minimum version
                         <b>1.6.5</b> required.
                       </p>
-</div>
-</div>
-</div>
-<div class="section-block" id="installation_steps">
-<div class="row">
-<div class="col-md-12 col-12">
-<h3 class="block-title">Installation Steps</h3>
-<p>To install a plugin, you must first upload the plugin files and then activate the theme. The
+                    </div>
+                  </div>
+                </div>
+                <div class="section-block" id="installation_steps">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <h3 class="block-title">Installation Steps</h3>
+                      <p>To install a plugin, you must first upload the plugin files and then activate the theme. The
                         plugin files can be uploaded in two ways:</p>
-<ul>
-<li><strong>FTP Upload:</strong> Using your FTP client, upload the non-zipped plugin folder into
+                      <ul>
+                        <li><strong>FTP Upload:</strong> Using your FTP client, upload the non-zipped plugin folder into
                           the /wp-content/plugins/ folder on your server.</li>
-<li><strong>WordPress Upload:</strong> Navigate to Plugins &gt;&gt; Add New &gt;&gt; Upload Plugin. Go to
+                        <li><strong>WordPress Upload:</strong> Navigate to Plugins &gt;&gt; Add New &gt;&gt; Upload
+                          Plugin. Go to
                           browse, and select the zipped theme folder. Hit "Install Now" and the theme will be uploaded
                           and installed.</li>
-</ul>
-<p>
-<strong class="steps"> Step 01:</strong>
+                      </ul>
+                      <p>
+                        <strong class="steps"> Step 01:</strong>
                         Go to WP admin dashboard and click on <em>Plugins &gt;&gt; Add New</em>.
                       </p>
-<div class="doc-img-box">
-<a class="venobox" href="img/installation/1.jpg">
-<img alt="doc_img" class="img-fluid" src="img/installation/1.jpg"/>
-</a>
-</div>
-<p>
-<strong class="steps"> Step 02:</strong>
+                      <div class="doc-img-box">
+                        <a class="venobox" href="img/installation/1.jpg">
+                          <img alt="doc_img" class="img-fluid" src="img/installation/1.jpg" />
+                        </a>
+                      </div>
+                      <p>
+                        <strong class="steps"> Step 02:</strong>
                         Click on <em> Upload Plugin</em> and upload the "ajaxified-faq-search.zip" file.
                       </p>
-<div class="doc-img-box">
-<a class="venobox" href="img/installation/2.jpg">
-<img alt="doc_img" class="img-fluid" src="img/installation/2.jpg"/>
-</a>
-</div>
-<p>
-<strong class="steps"> Step 03:</strong>
+                      <div class="doc-img-box">
+                        <a class="venobox" href="img/installation/2.jpg">
+                          <img alt="doc_img" class="img-fluid" src="img/installation/2.jpg" />
+                        </a>
+                      </div>
+                      <p>
+                        <strong class="steps"> Step 03:</strong>
                         Once plugin successfully uploaded in your server you will get an message to activate it. Click
                         on <b>Activate Plugin</b> Link and plugin will be ready to use . After activating plugin, you
                         will redirect in plugins section of wp-admin panel and display new installed plugins information
                         in there.
                       </p>
-<div class="doc-img-box">
-<a class="venobox" href="img/installation/3.jpg">
-<img alt="doc_img" class="img-fluid" src="img/installation/3.jpg"/>
-</a>
-</div>
-<p>
-<strong class="steps"> Step 04:</strong>
+                      <div class="doc-img-box">
+                        <a class="venobox" href="img/installation/3.jpg">
+                          <img alt="doc_img" class="img-fluid" src="img/installation/3.jpg" />
+                        </a>
+                      </div>
+                      <p>
+                        <strong class="steps"> Step 04:</strong>
                         Now you are ready to use Ajaxified FAQ Search Addon! In left sidebar menu you will see a new
                         section like following image.
                       </p>
-<div class="doc-img-box">
-<a class="venobox" href="img/installation/4.jpg">
-<img alt="doc_img" class="img-fluid" src="img/installation/4.jpg"/>
-</a>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!--  Operation Section -->
-<section class="doc-section" id="how_to_operate">
-<h3 class="section-title">Operate The Addon</h3>
-<div class="section-block">
-<p>- Once installation has been completed successfully, Addon automatically add a sticky button in
+                      <div class="doc-img-box">
+                        <a class="venobox" href="img/installation/4.jpg">
+                          <img alt="doc_img" class="img-fluid" src="img/installation/4.jpg" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <!--  Operation Section -->
+              <section class="doc-section" id="how_to_operate">
+                <h3 class="section-title">Operate The Addon</h3>
+                <div class="section-block">
+                  <p>- Once installation has been completed successfully, Addon automatically add a sticky button in
                     you're site right side. If you enable RTL mode then button will move to the left side.</p>
-<div class="doc-img-box">
-<a class="venobox" href="img/addon_output/sticky_button.png">
-<img alt="doc_img" class="img-fluid" src="img/addon_output/sticky_button.png"/>
-</a>
-</div>
-<p>- When users click on sticky button, a nice popup window will appear with a search box. Check
+                  <div class="doc-img-box">
+                    <a class="venobox" href="img/addon_output/sticky_button.png">
+                      <img alt="doc_img" class="img-fluid" src="img/addon_output/sticky_button.png" />
+                    </a>
+                  </div>
+                  <p>- When users click on sticky button, a nice popup window will appear with a search box. Check
                     following image-</p>
-<div class="doc-img-box">
-<a class="venobox" href="img/addon_output/demo.png">
-<img alt="doc_img" class="img-fluid" src="img/addon_output/demo.png"/>
-</a>
-</div>
-</div>
-</section>
-<!-- Shortcode Section  -->
-<section class="doc-section" id="plugin_shortcodes">
-<h2 class="section-title">Addon Shortcodes</h2>
-<div class="section-block">
-<p>The addon loads its frontend scripts and styles only when they are needed: on pages where the
+                  <div class="doc-img-box">
+                    <a class="venobox" href="img/addon_output/demo.png">
+                      <img alt="doc_img" class="img-fluid" src="img/addon_output/demo.png" />
+                    </a>
+                  </div>
+                </div>
+              </section>
+              <!-- Shortcode Section  -->
+              <section class="doc-section" id="plugin_shortcodes">
+                <h2 class="section-title">Addon Shortcodes</h2>
+                <div class="section-block">
+                  <p>The addon loads its frontend scripts and styles only when they are needed: on pages where the
                     <code>[afs_search]</code> shortcode is used, or site-wide while the sticky search button is enabled.
                     Its settings script loads only on the Ajaxified Search settings screen.
                   </p>
-<h3 class="block-title" id="display_search_box">Display Search Box:</h3>
-<p>You can also display search box any where of you're site using shortcode.</p>
-<pre class="language-markup"><code>[afs_search /]</code></pre>
-<h3 class="block-title" id="custom_search_placeholder">Custom Search Placeholder:</h3>
-<p>From version 1.0.4, we have added a new option to set custom placeholder text using shortcode. Just
+                  <h3 class="block-title" id="display_search_box">Display Search Box:</h3>
+                  <p>You can also display search box any where of you're site using shortcode.</p>
+                  <pre class="language-markup"><code>[afs_search /]</code></pre>
+                  <h3 class="block-title" id="custom_search_placeholder">Custom Search Placeholder:</h3>
+                  <p>From version 1.0.4, we have added a new option to set custom placeholder text using shortcode. Just
                     add new parameter called 'placeholder' in shortcode and add your own text as parameter value.</p>
-<pre class="language-markup"><code>[afs_search placeholder="your placeholder text"/]</code></pre>
-</div>
-</section>
-<!-- Options Panel Section  -->
-<section class="doc-section" id="addon_option_panel">
-<h2 class="section-title">Addon Option Panel</h2>
-<div class="section-block">
-<p>- Addon has extensive option panel that allows you to configure search window according to you're
+                  <pre class="language-markup"><code>[afs_search placeholder="your placeholder text"/]</code></pre>
+                </div>
+              </section>
+              <!-- Options Panel Section  -->
+              <section class="doc-section" id="addon_option_panel">
+                <h2 class="section-title">Addon Option Panel</h2>
+                <div class="section-block">
+                  <p>- Addon has extensive option panel that allows you to configure search window according to you're
                     need. You can set Sticky Button Display status, Sticky Container Background, Search Window
                     Background, Pop up Window In Animation, Pop up Window Out Animation, FAQ Pagination settings, and
                     the accordion theme used for search results.</p>
-<p>The accordion theme defaults to <strong>Default</strong> when no selection is saved. Choose a
+                  <p>The accordion theme defaults to <strong>Default</strong> when no selection is saved. Choose a
                     built-in theme or Custom Theme. Custom Theme colors are managed in the BWL Advanced FAQ Manager
                     settings panel; use the link below the theme selector to open it.</p>
-<div class="doc-img-box">
-<a class="venobox" href="img/options/option_panel.png">
-<img alt="doc_img" class="img-fluid" src="img/options/option_panel.png"/>
-</a>
-</div>
-</div>
-</section>
-<!-- Video Tutorial Section  -->
-<section class="doc-section" id="video_tutorials">
-<h2 class="section-title">Video Tutorials</h2>
-<div class="section-block">
-<ul>
-<li>
-<a class="venobox" data-autoplay="true" data-vbtype="video" href="https://www.youtube.com/watch?v=uhHJIZU8Puk">Ajaxified FAQ Search - Advanced FAQ Addon Video Review</a>
-</li>
-</ul>
-</div>
-</section>
-<!-- Translation Section  -->
-<section class="doc-section" id="translate_addon">
-<h2 class="section-title">Translate FAQ Plugin</h2>
-<p><strong>Ajaxified FAQ Search</strong> WordPress Plugin offers amazing translation feature. Besides
+                  <div class="doc-img-box">
+                    <a class="venobox" href="img/options/option_panel.png">
+                      <img alt="doc_img" class="img-fluid" src="img/options/option_panel.png" />
+                    </a>
+                  </div>
+                </div>
+              </section>
+              <!-- Video Tutorial Section  -->
+              <section class="doc-section" id="video_tutorials">
+                <h2 class="section-title">Video Tutorials</h2>
+                <div class="section-block">
+                  <ul>
+                    <li>
+                      <a class="venobox" data-autoplay="true" data-vbtype="video"
+                        href="https://www.youtube.com/watch?v=uhHJIZU8Puk">Ajaxified FAQ Search - Advanced FAQ Addon
+                        Video Review</a>
+                    </li>
+                  </ul>
+                </div>
+              </section>
+              <!-- Translation Section  -->
+              <section class="doc-section" id="translate_addon">
+                <h2 class="section-title">Translate FAQ Plugin</h2>
+                <p><strong>Ajaxified FAQ Search</strong> WordPress Plugin offers amazing translation feature. Besides
                   the English, you can easily translate the plugin text into other languages. Check following steps to
                   translate "Ajaxified FAQ Search" WordPress plugin.</p>
-<div class="section-block">
-<h3 class="block-title">Addon Translation Steps</h3>
-<div class="row">
-<div class="col-md-12 col-12">
-<p>
-<strong class="steps">Step 01: </strong> To translate the plugin texts, please download and
+                <div class="section-block">
+                  <h3 class="block-title">Addon Translation Steps</h3>
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <p>
+                        <strong class="steps">Step 01: </strong> To translate the plugin texts, please download and
                         install Poedit software in your computer. Here goes the download link-
                         <a href="https://poedit.net/download" target="_blank">https://poedit.net/download</a>
-</p>
-<p><strong class="steps">Step 02: </strong> Next, navigate to
+                      </p>
+                      <p><strong class="steps">Step 02: </strong> Next, navigate to
                         <strong>/wp-content/plugins/bwl-advanced-faq-manager/lang/</strong>. You will get a file named
                         <strong>en_EN.po</strong>.
                       </p>
-<p><strong class="steps">Step 03: </strong> Our Plugin text-domain is 'afs-addon'. Now, we want to
+                      <p><strong class="steps">Step 03: </strong> Our Plugin text-domain is 'afs-addon'. Now, we want to
                         translate our theme text in to <strong>Dutch</strong> language. So, copy
                         <strong>en_EN.po</strong> file and rename it as <strong>afs-addon-de_DE.po</strong>
-</p>
-<p><strong class="steps">Step 04: </strong> Now, open that newly created 'afs-addon-de_DE.po' file
+                      </p>
+                      <p><strong class="steps">Step 04: </strong> Now, open that newly created 'afs-addon-de_DE.po' file
                         using <strong>Poedit</strong> software. You will get all the plugin texts in there and you just
                         need to add appropriate translated text in <strong>Translation</strong> box.</p>
-<p><strong class="steps">Step 05: </strong> Finally, save the file and you will get
+                      <p><strong class="steps">Step 05: </strong> Finally, save the file and you will get
                         'afs-addon-de_DE.mo' file inside <strong>languages</strong> folder.</p>
-<div class="callout-block callout-info">
-<div class="icon-holder">
-<i class="fas fa-info-circle text-light"></i>
-</div>
-<div class="content">
-<h4 class="callout-title text-light">Note:</h4>
-<p class="text-light">Not sure about country and language code? Get your <a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Country-Codes.html#Country-Codes" target="_blank">Country Code </a> and <a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Usual-Language-Codes.html#Usual-Language-Codes" target="_blank">Language code</a>.</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Troubleshooting Section  -->
-<section class="doc-section" id="trouble_shoot">
-<h2 class="section-title">Troubleshooting</h2>
-<!--  FAQ/Troubleshoot Block  -->
-<div class="section-block">
-<!--  Start FAQ Section -->
-<div class="accordion" id="faq_accordion">
-<!--  FAQ#1 -->
-<div class="card">
-<div class="card-header" id="headingOne">
-<a class="btn-link collapsed" data-target="#faq_1" data-toggle="collapse" href="#"> <i class="fas fa-question-circle"></i> I got message - 'You need to download &amp; install BWL
+                      <div class="callout-block callout-info">
+                        <div class="icon-holder">
+                          <i class="fas fa-info-circle text-light"></i>
+                        </div>
+                        <div class="content">
+                          <h4 class="callout-title text-light">Note:</h4>
+                          <p class="text-light">Not sure about country and language code? Get your <a
+                              href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Country-Codes.html#Country-Codes"
+                              target="_blank">Country Code </a> and <a
+                              href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Usual-Language-Codes.html#Usual-Language-Codes"
+                              target="_blank">Language code</a>.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <!-- Troubleshooting Section  -->
+              <section class="doc-section" id="trouble_shoot">
+                <h2 class="section-title">Troubleshooting</h2>
+                <!--  FAQ/Troubleshoot Block  -->
+                <div class="section-block">
+                  <!--  Start FAQ Section -->
+                  <div class="accordion" id="faq_accordion">
+                    <!--  FAQ#1 -->
+                    <div class="card">
+                      <div class="card-header" id="headingOne">
+                        <a class="btn-link collapsed" data-target="#faq_1" data-toggle="collapse" href="#"> <i
+                            class="fas fa-question-circle"></i> I got message - 'You need to download &amp; install BWL
                           Advanced FAQ Manager Plugin to use Ajaxified FAQ Search - Advanced FAQ Addon. Minimum version
                           1.5.7 required ! '. What should I do? </a>
-</div>
-<div aria-labelledby="headingOne" class="collapse" data-parent="#faq_accordion" id="faq_1">
-<div class="card-body">
-<p>You need to install <a href="https://1.envato.market/baf-wp" target="_blank"> BWL Advanced
+                      </div>
+                      <div aria-labelledby="headingOne" class="collapse" data-parent="#faq_accordion" id="faq_1">
+                        <div class="card-body">
+                          <p>You need to install <a href="https://1.envato.market/baf-wp" target="_blank"> BWL Advanced
                               FAQ Manager Plugin</a> to use "Ajaxified FAQ Search - Advanced FAQ Addon".</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Upgrade Notes Section -->
-<section class="doc-section" id="upgrade_notes">
-<h2 class="section-title">Upgrade Notes</h2>
-<div class="section-block">
-<div class="row">
-<div class="col-md-12 col-12">
-<div class="callout-block callout-info">
-<div class="icon-holder">
-<i class="fas fa-info-circle text-light"></i>
-</div>
-<div class="content">
-<h4 class="callout-title text-light">Important Note:</h4>
-<p>If you modified any files of plugin, please take a backup before update all files and
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <!-- Upgrade Notes Section -->
+              <section class="doc-section" id="upgrade_notes">
+                <h2 class="section-title">Upgrade Notes</h2>
+                <div class="section-block">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <div class="callout-block callout-info">
+                        <div class="icon-holder">
+                          <i class="fas fa-info-circle text-light"></i>
+                        </div>
+                        <div class="content">
+                          <h4 class="callout-title text-light">Important Note:</h4>
+                          <p>If you modified any files of plugin, please take a backup before update all files and
                             folder. We highly recommend to take backup of language files.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="row">
-<div class="col-md-12 col-12">
-<p>
-<b>Upgrading from 2.1.1 to 2.1.2</b>
-</p>
-<ul>
-<li>Replace all files and directories in your <strong>plugins/ajaxified-faq-search</strong>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <p>
+                        <b>Upgrading from 2.1.1 to 2.1.2</b>
+                      </p>
+                      <ul>
+                        <li>Replace all files and directories in your <strong>plugins/ajaxified-faq-search</strong>
                           folder.</li>
-</ul>
-</div>
-</div>
-</div>
-</section>
-<!-- Developer Testing Section -->
-<section class="doc-section" id="developer_testing">
-<h2 class="section-title">Developer Testing</h2>
-<div class="section-block">
-<p>The plugin includes PHP quality checks, PHP unit tests, WordPress integration tests, and
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <!-- Developer Testing Section -->
+              <section class="doc-section" id="developer_testing">
+                <h2 class="section-title">Developer Testing</h2>
+                <div class="section-block">
+                  <p>The plugin includes PHP quality checks, PHP unit tests, WordPress integration tests, and
                     JavaScript unit tests. Install Composer and npm development dependencies from the plugin directory:
                   </p>
-<pre><code>composer install
+                  <pre><code>composer install
 npm ci</code></pre>
-<h3 class="block-title">PHP checks</h3>
-<pre><code>composer test:unit
+                  <h3 class="block-title">PHP checks</h3>
+                  <pre><code>composer test:unit
 composer lint:php
 composer analyse</code></pre>
-<p>PHPCS warnings remain visible. PHPCS errors and PHPStan findings fail the quality check.</p>
-<h3 class="block-title">JavaScript unit tests</h3>
-<pre><code>npm run test:unit:ci</code></pre>
-<h3 class="block-title">WordPress integration tests</h3>
-<p>Integration tests use a dedicated MySQL database in Docker and an isolated WordPress core
+                  <p>PHPCS warnings remain visible. PHPCS errors and PHPStan findings fail the quality check.</p>
+                  <h3 class="block-title">JavaScript unit tests</h3>
+                  <pre><code>npm run test:unit:ci</code></pre>
+                  <h3 class="block-title">WordPress integration tests</h3>
+                  <p>Integration tests use a dedicated MySQL database in Docker and an isolated WordPress core
                     checkout. Copy <code>.env.testing.example</code> to <code>.env.testing</code>, set
                     <code>AFS_WP_CORE_DIR</code> to the absolute path of the WordPress core checkout, and start the
                     test database:
                   </p>
-<pre><code>docker compose --env-file .env.testing -f compose.integration.yaml up -d --wait wordpress-test-db
+                  <pre><code>docker compose --env-file .env.testing -f compose.integration.yaml up -d --wait wordpress-test-db
 composer test:integration
 docker compose --env-file .env.testing -f compose.integration.yaml down --volumes --remove-orphans</code></pre>
-<p>The integration setup only accepts its dedicated <code>afs_wordpress_tests</code> database.
+                  <p>The integration setup only accepts its dedicated <code>afs_wordpress_tests</code> database.
                     Keep <code>.env.testing</code> local; it is ignored by Git.</p>
-<h3 class="block-title">GitLab CI</h3>
-<p>GitLab runs PHP quality, PHP unit, WordPress integration, and JavaScript unit jobs in the test
+                  <h3 class="block-title">GitLab CI</h3>
+                  <p>GitLab runs PHP quality, PHP unit, WordPress integration, and JavaScript unit jobs in the test
                     stage before build and deployment. These jobs are blocking, so a failed test prevents deployment.
                     CI integration tests use WordPress 7.0 and an isolated database for each pipeline.</p>
-</div>
-</section>
-<!-- Change Log Section  -->
-<section class="doc-section" id="change_log">
-<h2 class="section-title">Change Log</h2>
-<div class="section-block">
-<div class="row">
-<div class="col-md-12 col-12">
-<div class="changelog-release changelog-recent">
-<b>2026, December 23 - v 2.1.4</b>
-<ul class="square-list">
-<li><b>🔥 Updated:</b> Frontend scripts and styles now load when the sticky search button is enabled or the current page contains the search shortcode.</li>
-<li><b>🔥 Updated:</b> Admin scripts now load only on the Ajaxified Search settings screen.</li>
-<li><b>✅ Fixed:</b> Search AJAX requests issue to display results correctly.</li>
-<li><b>✅ Fixed:</b> FAQ Manager inline theme script output error.</li>
-<li><b>🚀 Added:</b> Accordion theme selection option in the plugin settings.</li>
-<li><b>🔥 Updated:</b> Security: Validated saved option values and theme colors before use in inline styles and AJAX markup.</li>
-<li><b>🔥 Updated:</b> Security: Rendered suggestion titles as text, rejected unsafe suggestion link protocols, and validated search request values.</li>
-<li><b>🚀 Added:</b> Security: Added nonce verification to the privileged installation counter request and removed dynamic shortcode construction.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-recent">
-<b>2025, July 30 - v 2.1.3</b>
-<ul class="square-list">
-<li><b>🔥 Updated:</b> Plugin code.</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-recent">
-<b>2025, June 30 - v 2.1.2</b>
-<ul class="square-list">
-<li><b>🔥 Updated:</b> Plugin code.</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-old">
-<b>2025, May 13 - v 2.0.1</b>
-<ul class="square-list">
-<li><b>🔥 Updated:</b> Options panel Settings.</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-old">
-<b>2025, April 24 - v 2.0.0</b>
-<ul class="square-list">
-<li><b>🔥 Updated:</b> Plugin for WordPress 6.8</li>
-<li><b>✅ Fixed:</b> Modal window hide issue.</li>
-<li><b>🔥 Updated:</b> Plugin meta information, options panel, shortcodes.</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-old">
-<b>2025, March 20 - v 1.1.9</b>
-<ul class="square-list">
-<li><b>🔥 Updated:</b> Plugin for WordPress 6.7.2</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-old">
-<b>2024, December 09 - v 1.1.8</b>
-<ul class="square-list">
-<li><b>🔥 Updated:</b> Plugin for WordPress 6.7.1</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-old">
-<b>2024, July 17 - v 1.1.7</b>
-<ul class="square-list">
-<li><b>🔥 Updated:</b> Plugin code.</li>
-<li><b>🔥 Updated:</b> Plugin for WordPress 6.5.5</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-old">
-<b>2024, June 14 - v 1.1.6</b>
-<ul class="square-list">
-<li><b>✅ Fixed:</b> Plugin update notice warning message.</li>
-<li><b>🔥 Updated:</b> Plugin for WordPress 6.5.4</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-old">
-<b>2023, September 11 - v 1.1.5</b>
-<ul class="square-list">
-<li><b>🔥 Updated:</b> Plugin code issues.</li>
-<li><b>🔥 Updated:</b> Plugin for WordPress 6.3.1</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<div class="changelog-release changelog-old">
-<b>2023, August 10 - v 1.1.4</b>
-<ul class="square-list">
-<li><b>✅ Fixed:</b> Plugin admin panel color picker issues.</li>
-<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-<li><b>🔥 Updated:</b> Plugin documentation.</li>
-</ul>
-</div>
-<p>
-<b>2023, August, 03 - v 1.1.3 </b>
-<br/><b>- Fixed:</b> Plugin code issues.
+                </div>
+              </section>
+              <!-- Change Log Section  -->
+              <section class="doc-section" id="change_log">
+                <h2 class="section-title">Change Log</h2>
+                <div class="section-block">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <div class="changelog-release changelog-recent">
+                        <b>2026, December 23 - v 2.1.4</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Frontend scripts and styles now load when the sticky search button is
+                            enabled or the current page contains the search shortcode.</li>
+                          <li><b>🔥 Updated:</b> Admin scripts now load only on the Ajaxified Search settings screen.
+                          </li>
+                          <li><b>✅ Fixed:</b> Search AJAX requests issue to display results correctly.</li>
+                          <li><b>✅ Fixed:</b> FAQ Manager inline theme script output error.</li>
+                          <li><b>🚀 Added:</b> Accordion theme selection option in the plugin settings.</li>
+                          <li><b>🔥 Updated:</b> Security: Validated saved option values and theme colors before use in
+                            inline styles and AJAX markup.</li>
+                          <li><b>🔥 Updated:</b> Security: Rendered suggestion titles as text, rejected unsafe
+                            suggestion link protocols, and validated search request values.</li>
+                          <li><b>🚀 Added:</b> Security: Added nonce verification to the privileged installation counter
+                            request and removed dynamic shortcode construction.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2025, July 30 - v 2.1.3</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin code.</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2025, June 30 - v 2.1.2</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin code.</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-old">
+                        <b>2025, May 13 - v 2.0.1</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Options panel Settings.</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-old">
+                        <b>2025, April 24 - v 2.0.0</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.8</li>
+                          <li><b>✅ Fixed:</b> Modal window hide issue.</li>
+                          <li><b>🔥 Updated:</b> Plugin meta information, options panel, shortcodes.</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-old">
+                        <b>2025, March 20 - v 1.1.9</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.7.2</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-old">
+                        <b>2024, December 09 - v 1.1.8</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.7.1</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-old">
+                        <b>2024, July 17 - v 1.1.7</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin code.</li>
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.5.5</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-old">
+                        <b>2024, June 14 - v 1.1.6</b>
+                        <ul class="square-list">
+                          <li><b>✅ Fixed:</b> Plugin update notice warning message.</li>
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.5.4</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-old">
+                        <b>2023, September 11 - v 1.1.5</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin code issues.</li>
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.3.1</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-old">
+                        <b>2023, August 10 - v 1.1.4</b>
+                        <ul class="square-list">
+                          <li><b>✅ Fixed:</b> Plugin admin panel color picker issues.</li>
+                          <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
+                        </ul>
+                      </div>
+                      <p>
+                        <b>2023, August, 03 - v 1.1.3 </b>
+                        <br /><b>- Fixed:</b> Plugin code issues.
                       </p>
-<p>
-<b>2023, July, 30 - v 1.1.2 </b>
-<br/><b>- Fixed:</b> Plugin code issues.
+                      <p>
+                        <b>2023, July, 30 - v 1.1.2 </b>
+                        <br /><b>- Fixed:</b> Plugin code issues.
                       </p>
-<p>
-<b>2023, July, 27 - v 1.1.1 </b>
-<br/><b>- Fixed:</b> Plugin code issues.
+                      <p>
+                        <b>2023, July, 27 - v 1.1.1 </b>
+                        <br /><b>- Fixed:</b> Plugin code issues.
                       </p>
-<p>
-<b>2019, January, 18 - v 1.0.5 </b>
-<br/><b>- Fixed:</b> Option panel color picker issue. <br/><b>- Improved:</b> Plugin
-                        performance. <br/><b>- Updated:</b> Plugin language/translation file. <br/><b>- Updated:</b>
+                      <p>
+                        <b>2019, January, 18 - v 1.0.5 </b>
+                        <br /><b>- Fixed:</b> Option panel color picker issue. <br /><b>- Improved:</b> Plugin
+                        performance. <br /><b>- Updated:</b> Plugin language/translation file. <br /><b>- Updated:</b>
                         Plugin documentation.
                       </p>
-<p>
-<b>2018, August, 25 - v 1.0.4 </b>
-<br/><b>- Added:</b> Option to insert custom place holder in search box. <br/><b>-
-                          Improved:</b> Plugin performance. <br/><b>- Updated:</b> Plugin language/translation file.
-                        <br/><b>- Updated:</b> Plugin documentation.
+                      <p>
+                        <b>2018, August, 25 - v 1.0.4 </b>
+                        <br /><b>- Added:</b> Option to insert custom place holder in search box. <br /><b>-
+                          Improved:</b> Plugin performance. <br /><b>- Updated:</b> Plugin language/translation file.
+                        <br /><b>- Updated:</b> Plugin documentation.
                       </p>
-<p>
-<b>2018, March, 24 - v 1.0.3 </b>
-<br/><b>- Improved:</b> Plugin performance. <br/><b>- Updated:</b> Plugin language/translation
-                        file. <br/><b>- Updated:</b> Plugin documentation.
+                      <p>
+                        <b>2018, March, 24 - v 1.0.3 </b>
+                        <br /><b>- Improved:</b> Plugin performance. <br /><b>- Updated:</b> Plugin language/translation
+                        file. <br /><b>- Updated:</b> Plugin documentation.
                       </p>
-<p>
-<b>2018, March, 06 - v 1.0.2 </b>
-<br/><b>- Improved:</b> Plugin performance. <br/><b>- Updated:</b> Plugin language/translation
-                        file. <br/><b>- Updated:</b> Plugin documentation.
+                      <p>
+                        <b>2018, March, 06 - v 1.0.2 </b>
+                        <br /><b>- Improved:</b> Plugin performance. <br /><b>- Updated:</b> Plugin language/translation
+                        file. <br /><b>- Updated:</b> Plugin documentation.
                       </p>
-<p>
-<b>2017, July, 31 - v 1.0.1 </b>
-<br/><b>- Improved</b> Addon Option Panel. <br/><b>- Fixed:</b> Language issue. <br/><b>-
-                          Fixed:</b> Color chooser issue in admin panel. <br/><b>- Improved:</b> Hide modal box first
-                        then display when load first time. <br/><b>- Improved:</b> Load JS and CSS file where actually
-                        required. <br/><b>- Improved:</b> Plugin performance. <br/><b>- Updated:</b> Plugin
-                        language/translation file. <br/><b>- Updated:</b> Plugin documentation.
+                      <p>
+                        <b>2017, July, 31 - v 1.0.1 </b>
+                        <br /><b>- Improved</b> Addon Option Panel. <br /><b>- Fixed:</b> Language issue. <br /><b>-
+                          Fixed:</b> Color chooser issue in admin panel. <br /><b>- Improved:</b> Hide modal box first
+                        then display when load first time. <br /><b>- Improved:</b> Load JS and CSS file where actually
+                        required. <br /><b>- Improved:</b> Plugin performance. <br /><b>- Updated:</b> Plugin
+                        language/translation file. <br /><b>- Updated:</b> Plugin documentation.
                       </p>
-<p>
-<b>2015, July, 06 - v 1.0.0 </b>
-<br/><i>- Initial release</i>
-</p>
-</div>
-</div>
-</div>
-<button aria-expanded="false" class="changelog-toggle" type="button">Show More</button></section>
-<!-- Source & Credit Section  -->
-<section class="doc-section" id="source_credit">
-<h2 class="section-title">Sources and Credits</h2>
-<div class="section-block">
-<div class="row">
-<div class="col-md-12 col-12">
-<ol>
-<li><a href="https://www.jquery.com/">jQuery Plugin</a><br/></li>
-<li><a href="fontawesome.io/">Font Awesome</a><br/></li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<footer class="footer text-center" id="footer">
-<div class="container">
-<div class="row">
-<div class="col-6 text-left">
-<span>Copyright © 2026 - <a class="text-info" href="https://bluewindlab.net/?utm_source=docs-plugins-addon&utm_medium=referral&utm_campaign=atfc-documentation&utm_content=footer" target="_blank">BlueWindLab</a>. All Rights Reserved.</span>
-</div>
-<div class="col-6 text-right">
-<!--/* This template is released under the Creative Commons Attribution 3.0 License. Please keep the attribution link below when using for your own project. Thank you for your support. :) If you'd like to use the template without the attribution, you can buy the commercial license via our website: themes.3rdwavemedia.com */-->
-<span>Designed by <a class="text-info" href="https://themes.3rdwavemedia.com/" target="_blank">Xiaoying
+                      <p>
+                        <b>2015, July, 06 - v 1.0.0 </b>
+                        <br /><i>- Initial release</i>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <button aria-expanded="false" class="changelog-toggle" type="button">Show More</button>
+              </section>
+              <!-- Source & Credit Section  -->
+              <section class="doc-section" id="source_credit">
+                <h2 class="section-title">Sources and Credits</h2>
+                <div class="section-block">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <ol>
+                        <li><a href="https://www.jquery.com/">jQuery Plugin</a><br /></li>
+                        <li><a href="fontawesome.io/">Font Awesome</a><br /></li>
+                      </ol>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer class="footer text-center" id="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-6 text-left">
+          <span>Copyright © 2026 - <a class="text-info"
+              href="https://bluewindlab.net/?utm_source=docs-plugins-addon&utm_medium=referral&utm_campaign=atfc-documentation&utm_content=footer"
+              target="_blank">BlueWindLab</a>. All Rights Reserved.</span>
+        </div>
+        <div class="col-6 text-right">
+          <!--/* This template is released under the Creative Commons Attribution 3.0 License. Please keep the attribution link below when using for your own project. Thank you for your support. :) If you'd like to use the template without the attribution, you can buy the commercial license via our website: themes.3rdwavemedia.com */-->
+          <span>Designed by <a class="text-info" href="https://themes.3rdwavemedia.com/" target="_blank">Xiaoying
               Riley</a>.</span>
-</div>
-</div>
-</div>
-</footer>
-<a id="backTop">Back To Top</a>
-<!-- Main Javascript -->
-<script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/all.min.js" type="text/javascript"></script>
-<script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/main.js" type="text/javascript"></script>
-<script>
-// Documentation changelog toggle
-(function () {
-  var section = document.getElementById('change_log') || document.getElementById('changelog');
-  var button = section && section.querySelector('.changelog-toggle');
-  if (!section || !button) return;
-  button.addEventListener('click', function () {
-    var expanded = section.classList.toggle('change-log-expanded');
-    button.setAttribute('aria-expanded', expanded ? 'true' : 'false');
-    button.textContent = expanded ? 'Show Less' : 'Show More';
-  });
-}());
-</script>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <a id="backTop">Back To Top</a>
+  <!-- Main Javascript -->
+  <script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/all.min.js" type="text/javascript"></script>
+  <script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/main.js" type="text/javascript"></script>
+  <script>
+    // Documentation changelog toggle
+    (function () {
+      var section = document.getElementById('change_log') || document.getElementById('changelog');
+      var button = section && section.querySelector('.changelog-toggle');
+      if (!section || !button) return;
+      button.addEventListener('click', function () {
+        var expanded = section.classList.toggle('change-log-expanded');
+        button.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+        button.textContent = expanded ? 'Show Less' : 'Show More';
+      });
+    }());
+  </script>
 </body>
+
 </html>
